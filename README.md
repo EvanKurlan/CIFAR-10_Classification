@@ -67,8 +67,6 @@ Outputs:
 
 ## Project notes
 
-- [milestoneDetails/milestone2.md](milestoneDetails/milestone2.md): data audit, split design, model comparison, error analysis and draft conclusion.
-- [MILESTONE2_PLAN.md](MILESTONE2_PLAN.md): the implementation plan the code follows.
 - [requirements.txt](requirements.txt): the Python dependencies.
 - `src/cifar_baseline.py`: loading, audit and majority-class baseline.
 - `src/data.py`, `src/models.py`, `src/evaluate.py`: the shared split, the model pipelines with their tuning grids, and the metrics.
@@ -79,4 +77,4 @@ Dataset source: Alex Krizhevsky, Vinod Nair, and Geoffrey Hinton, University of 
 
 ## Assistance declaration
 
-Generative AI assistance was used to create the initial project scaffold, README and analysis code. In Milestone 2 it was also used for the implementation plan, the experiment and figure code, and a draft of the write-up. See the full declaration in [milestoneDetails/milestone2.md](milestoneDetails/milestone2.md#repository-and-assistance-declaration).
+Generative AI assistance was used to create the initial project scaffold, README and analysis code. In Milestone 3, it was used to create the code of the models, the results, and visuals for each model. All critical decisions, like which models, loss functions, and output functions to use were made by me. Advanced prompting like in milestone2.md was used to achieve these specific outcomes.
