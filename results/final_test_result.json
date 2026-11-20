@@ -1,0 +1,248 @@
+{
+  "accuracy": 0.5144,
+  "macro_precision": 0.516807889791359,
+  "macro_recall": 0.5144,
+  "macro_f1": 0.513084470520639,
+  "per_class": {
+    "airplane": {
+      "precision": 0.5833333333333334,
+      "recall": 0.532,
+      "f1": 0.5564853556485355,
+      "support": 1000
+    },
+    "automobile": {
+      "precision": 0.6582138919514884,
+      "recall": 0.597,
+      "f1": 0.626114315679077,
+      "support": 1000
+    },
+    "bird": {
+      "precision": 0.39666357738646896,
+      "recall": 0.428,
+      "f1": 0.41173641173641173,
+      "support": 1000
+    },
+    "cat": {
+      "precision": 0.329923273657289,
+      "recall": 0.387,
+      "f1": 0.3561895996318454,
+      "support": 1000
+    },
+    "deer": {
+      "precision": 0.4680589680589681,
+      "recall": 0.381,
+      "f1": 0.42006615214994486,
+      "support": 1000
+    },
+    "dog": {
+      "precision": 0.4577181208053691,
+      "recall": 0.341,
+      "f1": 0.39083094555873926,
+      "support": 1000
+    },
+    "frog": {
+      "precision": 0.533500837520938,
+      "recall": 0.637,
+      "f1": 0.5806745670009116,
+      "support": 1000
+    },
+    "horse": {
+      "precision": 0.5776892430278885,
+      "recall": 0.58,
+      "f1": 0.5788423153692615,
+      "support": 1000
+    },
+    "ship": {
+      "precision": 0.6313320825515948,
+      "recall": 0.673,
+      "f1": 0.6515004840271055,
+      "support": 1000
+    },
+    "truck": {
+      "precision": 0.5316455696202531,
+      "recall": 0.588,
+      "f1": 0.5584045584045584,
+      "support": 1000
+    }
+  },
+  "confusion_matrix": [
+    [
+      532,
+      35,
+      118,
+      36,
+      24,
+      15,
+      26,
+      30,
+      119,
+      65
+    ],
+    [
+      39,
+      597,
+      19,
+      28,
+      11,
+      10,
+      24,
+      13,
+      79,
+      180
+    ],
+    [
+      62,
+      10,
+      428,
+      116,
+      112,
+      61,
+      102,
+      64,
+      20,
+      25
+    ],
+    [
+      15,
+      13,
+      98,
+      387,
+      49,
+      158,
+      130,
+      64,
+      28,
+      58
+    ],
+    [
+      31,
+      7,
+      145,
+      97,
+      381,
+      52,
+      142,
+      97,
+      28,
+      20
+    ],
+    [
+      16,
+      9,
+      103,
+      247,
+      65,
+      341,
+      69,
+      91,
+      31,
+      28
+    ],
+    [
+      12,
+      8,
+      65,
+      113,
+      63,
+      30,
+      637,
+      20,
+      20,
+      32
+    ],
+    [
+      42,
+      11,
+      68,
+      81,
+      75,
+      55,
+      29,
+      580,
+      10,
+      49
+    ],
+    [
+      102,
+      64,
+      20,
+      23,
+      19,
+      11,
+      15,
+      12,
+      673,
+      61
+    ],
+    [
+      61,
+      153,
+      15,
+      45,
+      15,
+      12,
+      20,
+      33,
+      58,
+      588
+    ]
+  ],
+  "class_order": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "predict_time_s": 0.17917040002066642,
+  "fit_time_s": 207.76294929999858,
+  "convergence_warnings": [],
+  "settings": "hidden=(512, 256), alpha=0.1, relu, adam, lr=0.001, batch=256, early_stopping",
+  "model": "MLP",
+  "params": {
+    "mlpclassifier__alpha": 0.1,
+    "mlpclassifier__hidden_layer_sizes": [
+      512,
+      256
+    ]
+  },
+  "train_images": 50000,
+  "evaluated_on": "official CIFAR-10 test set (10000 images), opened once",
+  "top_confusions": [
+    {
+      "true": "dog",
+      "predicted": "cat",
+      "count": 247,
+      "pct_of_true_class": 0.247
+    },
+    {
+      "true": "automobile",
+      "predicted": "truck",
+      "count": 180,
+      "pct_of_true_class": 0.18
+    },
+    {
+      "true": "cat",
+      "predicted": "dog",
+      "count": 158,
+      "pct_of_true_class": 0.158
+    },
+    {
+      "true": "truck",
+      "predicted": "automobile",
+      "count": 153,
+      "pct_of_true_class": 0.153
+    },
+    {
+      "true": "deer",
+      "predicted": "bird",
+      "count": 145,
+      "pct_of_true_class": 0.145
+    }
+  ]
+}

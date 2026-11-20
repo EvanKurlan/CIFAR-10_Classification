@@ -1,0 +1,13 @@
+[22:37:45] Loading CIFAR-10 ...
+[22:37:50] CV over 7 architectures on 10000 images ...
+[22:45:31]   CV done in 461s
+[22:45:31] Fitting each architecture on 40000 images, 4 in parallel ...
+[22:59:28]   validation fits done in 836s
+[22:59:28]   (256,)           CV 0.4071  val 0.5016
+[22:59:28]   (512,)           CV 0.4117  val 0.5153
+[22:59:28]   (1024,)          CV 0.3962  val 0.5115
+[22:59:28]   (512, 256)       CV 0.4266  val 0.5028
+[22:59:28]   (512, 512)       CV 0.4269  val 0.5269
+[22:59:28]   (1024, 512)      CV 0.4229  val 0.5222
+[22:59:28]   (512, 256, 128)  CV 0.4176  val 0.5083
+[22:59:28] Saved results to C:\Users\ekurl\MachineLearning\23102321_Milestone2\results\architecture_sweep.json and figure to C:\Users\ekurl\MachineLearning\23102321_Milestone2\figures
