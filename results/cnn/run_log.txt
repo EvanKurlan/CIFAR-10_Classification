@@ -1,0 +1,715 @@
+[17:13:18] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[17:13:26] Saved C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn\data_check.png
+[17:17:11] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[17:17:18] Data: fit 36,000 / early-stop 4,000 / validation 10,000 images
+[17:17:19] A seed 0: Lecture compact CNN (slide 27); 20,042 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[17:17:24] [run 1/6 | 0% of runs done] A_s0 epoch   1 (max 100) ( 5.2s) | train loss 1.923 acc 0.294 | holdout loss 1.786 acc 0.357 | lr 1.0e-03 | best 0.357 @ epoch 1
+[17:17:28] [run 1/6 | 0% of runs done] A_s0 epoch   2 (max 100) ( 4.1s) | train loss 1.675 acc 0.389 | holdout loss 1.629 acc 0.419 | lr 1.0e-03 | best 0.419 @ epoch 2
+[17:17:32] [run 1/6 | 0% of runs done] A_s0 epoch   3 (max 100) ( 4.0s) | train loss 1.577 acc 0.435 | holdout loss 1.568 acc 0.444 | lr 1.0e-03 | best 0.444 @ epoch 3
+[17:17:36] [run 1/6 | 0% of runs done] A_s0 epoch   4 (max 100) ( 4.0s) | train loss 1.502 acc 0.467 | holdout loss 1.488 acc 0.488 | lr 1.0e-03 | best 0.488 @ epoch 4
+[17:17:40] [run 1/6 | 0% of runs done] A_s0 epoch   5 (max 100) ( 4.0s) | train loss 1.453 acc 0.486 | holdout loss 1.441 acc 0.503 | lr 1.0e-03 | best 0.503 @ epoch 5
+[17:17:44] [run 1/6 | 0% of runs done] A_s0 epoch   6 (max 100) ( 4.0s) | train loss 1.410 acc 0.505 | holdout loss 1.437 acc 0.502 | lr 1.0e-03 | best 0.503 @ epoch 5
+[17:17:48] [run 1/6 | 0% of runs done] A_s0 epoch   7 (max 100) ( 4.0s) | train loss 1.373 acc 0.518 | holdout loss 1.388 acc 0.513 | lr 1.0e-03 | best 0.513 @ epoch 7
+[17:17:52] [run 1/6 | 0% of runs done] A_s0 epoch   8 (max 100) ( 4.0s) | train loss 1.344 acc 0.528 | holdout loss 1.415 acc 0.494 | lr 1.0e-03 | best 0.513 @ epoch 7
+[17:17:56] [run 1/6 | 0% of runs done] A_s0 epoch   9 (max 100) ( 4.0s) | train loss 1.323 acc 0.535 | holdout loss 1.359 acc 0.529 | lr 1.0e-03 | best 0.529 @ epoch 9
+[17:18:00] [run 1/6 | 0% of runs done] A_s0 epoch  10 (max 100) ( 4.0s) | train loss 1.299 acc 0.545 | holdout loss 1.334 acc 0.535 | lr 1.0e-03 | best 0.535 @ epoch 10
+[17:18:04] [run 1/6 | 0% of runs done] A_s0 epoch  11 (max 100) ( 4.1s) | train loss 1.282 acc 0.551 | holdout loss 1.317 acc 0.533 | lr 1.0e-03 | best 0.535 @ epoch 10
+[17:18:08] [run 1/6 | 0% of runs done] A_s0 epoch  12 (max 100) ( 4.0s) | train loss 1.269 acc 0.555 | holdout loss 1.312 acc 0.537 | lr 1.0e-03 | best 0.537 @ epoch 12
+[17:18:12] [run 1/6 | 0% of runs done] A_s0 epoch  13 (max 100) ( 4.0s) | train loss 1.249 acc 0.561 | holdout loss 1.294 acc 0.548 | lr 1.0e-03 | best 0.548 @ epoch 13
+[17:18:16] [run 1/6 | 0% of runs done] A_s0 epoch  14 (max 100) ( 4.0s) | train loss 1.235 acc 0.567 | holdout loss 1.307 acc 0.536 | lr 1.0e-03 | best 0.548 @ epoch 13
+[17:18:20] [run 1/6 | 0% of runs done] A_s0 epoch  15 (max 100) ( 4.0s) | train loss 1.222 acc 0.572 | holdout loss 1.266 acc 0.558 | lr 1.0e-03 | best 0.558 @ epoch 15
+[17:18:24] [run 1/6 | 0% of runs done] A_s0 epoch  16 (max 100) ( 4.0s) | train loss 1.209 acc 0.576 | holdout loss 1.260 acc 0.558 | lr 1.0e-03 | best 0.558 @ epoch 16
+[17:18:28] [run 1/6 | 0% of runs done] A_s0 epoch  17 (max 100) ( 4.0s) | train loss 1.197 acc 0.579 | holdout loss 1.256 acc 0.562 | lr 1.0e-03 | best 0.562 @ epoch 17
+[17:18:32] [run 1/6 | 0% of runs done] A_s0 epoch  18 (max 100) ( 4.0s) | train loss 1.186 acc 0.584 | holdout loss 1.229 acc 0.571 | lr 1.0e-03 | best 0.571 @ epoch 18
+[17:18:36] [run 1/6 | 0% of runs done] A_s0 epoch  19 (max 100) ( 4.0s) | train loss 1.177 acc 0.588 | holdout loss 1.228 acc 0.571 | lr 1.0e-03 | best 0.571 @ epoch 18
+[17:18:40] [run 1/6 | 0% of runs done] A_s0 epoch  20 (max 100) ( 4.0s) | train loss 1.166 acc 0.591 | holdout loss 1.231 acc 0.566 | lr 1.0e-03 | best 0.571 @ epoch 18
+[17:18:45] [run 1/6 | 0% of runs done] A_s0 epoch  21 (max 100) ( 4.1s) | train loss 1.159 acc 0.594 | holdout loss 1.288 acc 0.553 | lr 1.0e-03 | best 0.571 @ epoch 18
+[17:18:49] [run 1/6 | 0% of runs done] A_s0 epoch  22 (max 100) ( 4.0s) | train loss 1.147 acc 0.598 | holdout loss 1.217 acc 0.577 | lr 1.0e-03 | best 0.577 @ epoch 22
+[17:18:53] [run 1/6 | 0% of runs done] A_s0 epoch  23 (max 100) ( 4.0s) | train loss 1.140 acc 0.602 | holdout loss 1.202 acc 0.579 | lr 1.0e-03 | best 0.579 @ epoch 23
+[17:18:57] [run 1/6 | 0% of runs done] A_s0 epoch  24 (max 100) ( 4.1s) | train loss 1.128 acc 0.604 | holdout loss 1.192 acc 0.585 | lr 1.0e-03 | best 0.585 @ epoch 24
+[17:19:01] [run 1/6 | 0% of runs done] A_s0 epoch  25 (max 100) ( 4.0s) | train loss 1.122 acc 0.608 | holdout loss 1.224 acc 0.562 | lr 1.0e-03 | best 0.585 @ epoch 24
+[17:19:05] [run 1/6 | 0% of runs done] A_s0 epoch  26 (max 100) ( 4.0s) | train loss 1.119 acc 0.609 | holdout loss 1.176 acc 0.589 | lr 1.0e-03 | best 0.589 @ epoch 26
+[17:19:09] [run 1/6 | 0% of runs done] A_s0 epoch  27 (max 100) ( 4.0s) | train loss 1.108 acc 0.614 | holdout loss 1.204 acc 0.581 | lr 1.0e-03 | best 0.589 @ epoch 26
+[17:19:13] [run 1/6 | 0% of runs done] A_s0 epoch  28 (max 100) ( 4.0s) | train loss 1.101 acc 0.615 | holdout loss 1.198 acc 0.584 | lr 1.0e-03 | best 0.589 @ epoch 26
+[17:19:17] [run 1/6 | 0% of runs done] A_s0 epoch  29 (max 100) ( 4.0s) | train loss 1.105 acc 0.612 | holdout loss 1.148 acc 0.600 | lr 1.0e-03 | best 0.600 @ epoch 29
+[17:19:21] [run 1/6 | 0% of runs done] A_s0 epoch  30 (max 100) ( 4.1s) | train loss 1.085 acc 0.622 | holdout loss 1.164 acc 0.596 | lr 1.0e-03 | best 0.600 @ epoch 29
+[17:19:25] [run 1/6 | 0% of runs done] A_s0 epoch  31 (max 100) ( 4.1s) | train loss 1.082 acc 0.622 | holdout loss 1.182 acc 0.589 | lr 1.0e-03 | best 0.600 @ epoch 29
+[17:19:29] [run 1/6 | 0% of runs done] A_s0 epoch  32 (max 100) ( 4.0s) | train loss 1.075 acc 0.626 | holdout loss 1.139 acc 0.598 | lr 1.0e-03 | best 0.600 @ epoch 29
+[17:19:33] [run 1/6 | 0% of runs done] A_s0 epoch  33 (max 100) ( 4.1s) | train loss 1.067 acc 0.627 | holdout loss 1.137 acc 0.605 | lr 1.0e-03 | best 0.605 @ epoch 33
+[17:19:37] [run 1/6 | 0% of runs done] A_s0 epoch  34 (max 100) ( 4.1s) | train loss 1.066 acc 0.627 | holdout loss 1.135 acc 0.605 | lr 1.0e-03 | best 0.605 @ epoch 33
+[17:19:41] [run 1/6 | 0% of runs done] A_s0 epoch  35 (max 100) ( 4.1s) | train loss 1.057 acc 0.633 | holdout loss 1.132 acc 0.609 | lr 1.0e-03 | best 0.609 @ epoch 35
+[17:19:45] [run 1/6 | 0% of runs done] A_s0 epoch  36 (max 100) ( 4.1s) | train loss 1.051 acc 0.634 | holdout loss 1.164 acc 0.593 | lr 1.0e-03 | best 0.609 @ epoch 35
+[17:19:49] [run 1/6 | 0% of runs done] A_s0 epoch  37 (max 100) ( 4.0s) | train loss 1.047 acc 0.635 | holdout loss 1.134 acc 0.602 | lr 1.0e-03 | best 0.609 @ epoch 35
+[17:19:53] [run 1/6 | 0% of runs done] A_s0 epoch  38 (max 100) ( 4.0s) | train loss 1.037 acc 0.638 | holdout loss 1.111 acc 0.615 | lr 1.0e-03 | best 0.615 @ epoch 38
+[17:19:57] [run 1/6 | 0% of runs done] A_s0 epoch  39 (max 100) ( 4.0s) | train loss 1.038 acc 0.635 | holdout loss 1.108 acc 0.617 | lr 1.0e-03 | best 0.617 @ epoch 39
+[17:20:01] [run 1/6 | 0% of runs done] A_s0 epoch  40 (max 100) ( 4.1s) | train loss 1.029 acc 0.641 | holdout loss 1.132 acc 0.601 | lr 1.0e-03 | best 0.617 @ epoch 39
+[17:20:05] [run 1/6 | 0% of runs done] A_s0 epoch  41 (max 100) ( 4.1s) | train loss 1.025 acc 0.641 | holdout loss 1.119 acc 0.605 | lr 1.0e-03 | best 0.617 @ epoch 39
+[17:20:09] [run 1/6 | 0% of runs done] A_s0 epoch  42 (max 100) ( 4.0s) | train loss 1.022 acc 0.641 | holdout loss 1.099 acc 0.618 | lr 1.0e-03 | best 0.618 @ epoch 42
+[17:20:14] [run 1/6 | 0% of runs done] A_s0 epoch  43 (max 100) ( 4.1s) | train loss 1.015 acc 0.645 | holdout loss 1.084 acc 0.624 | lr 1.0e-03 | best 0.624 @ epoch 43
+[17:20:18] [run 1/6 | 0% of runs done] A_s0 epoch  44 (max 100) ( 4.1s) | train loss 1.007 acc 0.650 | holdout loss 1.096 acc 0.618 | lr 1.0e-03 | best 0.624 @ epoch 43
+[17:20:22] [run 1/6 | 0% of runs done] A_s0 epoch  45 (max 100) ( 4.0s) | train loss 1.010 acc 0.647 | holdout loss 1.089 acc 0.615 | lr 1.0e-03 | best 0.624 @ epoch 43
+[17:20:26] [run 1/6 | 0% of runs done] A_s0 epoch  46 (max 100) ( 4.0s) | train loss 0.999 acc 0.653 | holdout loss 1.074 acc 0.618 | lr 1.0e-03 | best 0.624 @ epoch 43
+[17:20:30] [run 1/6 | 0% of runs done] A_s0 epoch  47 (max 100) ( 4.0s) | train loss 0.999 acc 0.650 | holdout loss 1.087 acc 0.622 | lr 1.0e-03 | best 0.624 @ epoch 43
+[17:20:34] [run 1/6 | 0% of runs done] A_s0 epoch  48 (max 100) ( 4.0s) | train loss 0.995 acc 0.652 | holdout loss 1.077 acc 0.626 | lr 1.0e-03 | best 0.626 @ epoch 48
+[17:20:38] [run 1/6 | 0% of runs done] A_s0 epoch  49 (max 100) ( 4.0s) | train loss 0.988 acc 0.656 | holdout loss 1.068 acc 0.618 | lr 1.0e-03 | best 0.626 @ epoch 48
+[17:20:42] [run 1/6 | 0% of runs done] A_s0 epoch  50 (max 100) ( 4.0s) | train loss 0.987 acc 0.655 | holdout loss 1.071 acc 0.623 | lr 1.0e-03 | best 0.626 @ epoch 48
+[17:20:46] [run 1/6 | 0% of runs done] A_s0 epoch  51 (max 100) ( 4.1s) | train loss 0.981 acc 0.656 | holdout loss 1.074 acc 0.625 | lr 1.0e-03 | best 0.626 @ epoch 48
+[17:20:50] [run 1/6 | 0% of runs done] A_s0 epoch  52 (max 100) ( 4.0s) | train loss 0.976 acc 0.659 | holdout loss 1.064 acc 0.629 | lr 1.0e-03 | best 0.629 @ epoch 52
+[17:20:54] [run 1/6 | 0% of runs done] A_s0 epoch  53 (max 100) ( 4.2s) | train loss 0.976 acc 0.657 | holdout loss 1.095 acc 0.621 | lr 1.0e-03 | best 0.629 @ epoch 52
+[17:20:58] [run 1/6 | 0% of runs done] A_s0 epoch  54 (max 100) ( 4.2s) | train loss 0.967 acc 0.665 | holdout loss 1.039 acc 0.639 | lr 1.0e-03 | best 0.639 @ epoch 54
+[17:21:02] [run 1/6 | 0% of runs done] A_s0 epoch  55 (max 100) ( 4.1s) | train loss 0.963 acc 0.664 | holdout loss 1.040 acc 0.633 | lr 1.0e-03 | best 0.639 @ epoch 54
+[17:21:07] [run 1/6 | 0% of runs done] A_s0 epoch  56 (max 100) ( 4.1s) | train loss 0.962 acc 0.663 | holdout loss 1.077 acc 0.626 | lr 1.0e-03 | best 0.639 @ epoch 54
+[17:21:11] [run 1/6 | 0% of runs done] A_s0 epoch  57 (max 100) ( 4.0s) | train loss 0.957 acc 0.666 | holdout loss 1.081 acc 0.616 | lr 1.0e-03 | best 0.639 @ epoch 54
+[17:21:15] [run 1/6 | 0% of runs done] A_s0 epoch  58 (max 100) ( 4.0s) | train loss 0.957 acc 0.663 | holdout loss 1.042 acc 0.638 | lr 1.0e-03 | best 0.639 @ epoch 54
+[17:21:19] [run 1/6 | 0% of runs done] A_s0 epoch  59 (max 100) ( 4.1s) | train loss 0.949 acc 0.669 | holdout loss 1.051 acc 0.628 | lr 5.0e-04 | best 0.639 @ epoch 54
+[17:21:23] [run 1/6 | 0% of runs done] A_s0 epoch  60 (max 100) ( 4.0s) | train loss 0.928 acc 0.678 | holdout loss 1.029 acc 0.641 | lr 5.0e-04 | best 0.641 @ epoch 60
+[17:21:27] [run 1/6 | 0% of runs done] A_s0 epoch  61 (max 100) ( 4.1s) | train loss 0.925 acc 0.678 | holdout loss 1.030 acc 0.635 | lr 5.0e-04 | best 0.641 @ epoch 60
+[17:21:31] [run 1/6 | 0% of runs done] A_s0 epoch  62 (max 100) ( 4.0s) | train loss 0.923 acc 0.679 | holdout loss 1.023 acc 0.642 | lr 5.0e-04 | best 0.642 @ epoch 62
+[17:21:35] [run 1/6 | 0% of runs done] A_s0 epoch  63 (max 100) ( 4.0s) | train loss 0.924 acc 0.678 | holdout loss 1.025 acc 0.637 | lr 5.0e-04 | best 0.642 @ epoch 62
+[17:21:39] [run 1/6 | 0% of runs done] A_s0 epoch  64 (max 100) ( 4.0s) | train loss 0.918 acc 0.680 | holdout loss 1.039 acc 0.637 | lr 5.0e-04 | best 0.642 @ epoch 62
+[17:21:43] [run 1/6 | 0% of runs done] A_s0 epoch  65 (max 100) ( 4.0s) | train loss 0.919 acc 0.679 | holdout loss 1.024 acc 0.638 | lr 5.0e-04 | best 0.642 @ epoch 62
+[17:21:47] [run 1/6 | 0% of runs done] A_s0 epoch  66 (max 100) ( 4.0s) | train loss 0.918 acc 0.681 | holdout loss 1.007 acc 0.648 | lr 5.0e-04 | best 0.648 @ epoch 66
+[17:21:51] [run 1/6 | 0% of runs done] A_s0 epoch  67 (max 100) ( 4.0s) | train loss 0.918 acc 0.682 | holdout loss 1.019 acc 0.642 | lr 5.0e-04 | best 0.648 @ epoch 66
+[17:21:55] [run 1/6 | 0% of runs done] A_s0 epoch  68 (max 100) ( 4.0s) | train loss 0.911 acc 0.684 | holdout loss 1.018 acc 0.645 | lr 5.0e-04 | best 0.648 @ epoch 66
+[17:21:59] [run 1/6 | 0% of runs done] A_s0 epoch  69 (max 100) ( 4.0s) | train loss 0.910 acc 0.683 | holdout loss 1.024 acc 0.641 | lr 5.0e-04 | best 0.648 @ epoch 66
+[17:22:03] [run 1/6 | 0% of runs done] A_s0 epoch  70 (max 100) ( 4.0s) | train loss 0.910 acc 0.684 | holdout loss 1.026 acc 0.638 | lr 5.0e-04 | best 0.648 @ epoch 66
+[17:22:07] [run 1/6 | 0% of runs done] A_s0 epoch  71 (max 100) ( 4.1s) | train loss 0.905 acc 0.686 | holdout loss 1.016 acc 0.641 | lr 2.5e-04 | best 0.648 @ epoch 66
+[17:22:11] [run 1/6 | 0% of runs done] A_s0 epoch  72 (max 100) ( 4.0s) | train loss 0.894 acc 0.690 | holdout loss 1.009 acc 0.645 | lr 2.5e-04 | best 0.648 @ epoch 66
+[17:22:15] [run 1/6 | 0% of runs done] A_s0 epoch  73 (max 100) ( 4.1s) | train loss 0.893 acc 0.690 | holdout loss 1.004 acc 0.644 | lr 2.5e-04 | best 0.648 @ epoch 66
+[17:22:19] [run 1/6 | 0% of runs done] A_s0 epoch  74 (max 100) ( 4.1s) | train loss 0.891 acc 0.692 | holdout loss 1.002 acc 0.648 | lr 2.5e-04 | best 0.648 @ epoch 66
+[17:22:23] [run 1/6 | 0% of runs done] A_s0 epoch  75 (max 100) ( 4.0s) | train loss 0.890 acc 0.692 | holdout loss 1.006 acc 0.650 | lr 2.5e-04 | best 0.650 @ epoch 75
+[17:22:27] [run 1/6 | 0% of runs done] A_s0 epoch  76 (max 100) ( 4.0s) | train loss 0.890 acc 0.692 | holdout loss 0.995 acc 0.650 | lr 2.5e-04 | best 0.650 @ epoch 76
+[17:22:31] [run 1/6 | 0% of runs done] A_s0 epoch  77 (max 100) ( 4.0s) | train loss 0.890 acc 0.693 | holdout loss 1.005 acc 0.647 | lr 2.5e-04 | best 0.650 @ epoch 76
+[17:22:36] [run 1/6 | 0% of runs done] A_s0 epoch  78 (max 100) ( 4.1s) | train loss 0.889 acc 0.691 | holdout loss 1.000 acc 0.650 | lr 2.5e-04 | best 0.650 @ epoch 78
+[17:22:40] [run 1/6 | 0% of runs done] A_s0 epoch  79 (max 100) ( 4.0s) | train loss 0.887 acc 0.693 | holdout loss 0.999 acc 0.653 | lr 2.5e-04 | best 0.653 @ epoch 79
+[17:22:44] [run 1/6 | 0% of runs done] A_s0 epoch  80 (max 100) ( 4.0s) | train loss 0.885 acc 0.693 | holdout loss 0.999 acc 0.653 | lr 2.5e-04 | best 0.653 @ epoch 79
+[17:22:48] [run 1/6 | 0% of runs done] A_s0 epoch  81 (max 100) ( 4.1s) | train loss 0.883 acc 0.694 | holdout loss 0.997 acc 0.651 | lr 1.3e-04 | best 0.653 @ epoch 79
+[17:22:52] [run 1/6 | 0% of runs done] A_s0 epoch  82 (max 100) ( 4.0s) | train loss 0.877 acc 0.696 | holdout loss 0.992 acc 0.652 | lr 1.3e-04 | best 0.653 @ epoch 79
+[17:22:56] [run 1/6 | 0% of runs done] A_s0 epoch  83 (max 100) ( 4.1s) | train loss 0.877 acc 0.695 | holdout loss 0.994 acc 0.652 | lr 1.3e-04 | best 0.653 @ epoch 79
+[17:23:00] [run 1/6 | 0% of runs done] A_s0 epoch  84 (max 100) ( 4.0s) | train loss 0.877 acc 0.696 | holdout loss 0.991 acc 0.655 | lr 1.3e-04 | best 0.655 @ epoch 84
+[17:23:04] [run 1/6 | 0% of runs done] A_s0 epoch  85 (max 100) ( 4.0s) | train loss 0.876 acc 0.696 | holdout loss 0.993 acc 0.650 | lr 1.3e-04 | best 0.655 @ epoch 84
+[17:23:08] [run 1/6 | 0% of runs done] A_s0 epoch  86 (max 100) ( 4.0s) | train loss 0.876 acc 0.697 | holdout loss 0.992 acc 0.649 | lr 1.3e-04 | best 0.655 @ epoch 84
+[17:23:12] [run 1/6 | 0% of runs done] A_s0 epoch  87 (max 100) ( 4.1s) | train loss 0.875 acc 0.697 | holdout loss 0.993 acc 0.651 | lr 1.3e-04 | best 0.655 @ epoch 84
+[17:23:16] [run 1/6 | 0% of runs done] A_s0 epoch  88 (max 100) ( 4.1s) | train loss 0.874 acc 0.697 | holdout loss 0.997 acc 0.651 | lr 1.3e-04 | best 0.655 @ epoch 84
+[17:23:20] [run 1/6 | 0% of runs done] A_s0 epoch  89 (max 100) ( 4.0s) | train loss 0.874 acc 0.697 | holdout loss 0.992 acc 0.650 | lr 6.3e-05 | best 0.655 @ epoch 84
+[17:23:24] [run 1/6 | 0% of runs done] A_s0 epoch  90 (max 100) ( 4.0s) | train loss 0.870 acc 0.699 | holdout loss 0.987 acc 0.657 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:28] [run 1/6 | 0% of runs done] A_s0 epoch  91 (max 100) ( 4.1s) | train loss 0.869 acc 0.699 | holdout loss 0.989 acc 0.655 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:32] [run 1/6 | 0% of runs done] A_s0 epoch  92 (max 100) ( 4.0s) | train loss 0.870 acc 0.699 | holdout loss 0.990 acc 0.654 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:36] [run 1/6 | 0% of runs done] A_s0 epoch  93 (max 100) ( 4.0s) | train loss 0.869 acc 0.700 | holdout loss 0.989 acc 0.653 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:40] [run 1/6 | 0% of runs done] A_s0 epoch  94 (max 100) ( 4.0s) | train loss 0.869 acc 0.699 | holdout loss 0.986 acc 0.655 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:44] [run 1/6 | 0% of runs done] A_s0 epoch  95 (max 100) ( 4.0s) | train loss 0.869 acc 0.698 | holdout loss 0.989 acc 0.656 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:48] [run 1/6 | 0% of runs done] A_s0 epoch  96 (max 100) ( 4.0s) | train loss 0.869 acc 0.700 | holdout loss 0.989 acc 0.654 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:52] [run 1/6 | 0% of runs done] A_s0 epoch  97 (max 100) ( 4.1s) | train loss 0.868 acc 0.698 | holdout loss 0.986 acc 0.656 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:23:56] [run 1/6 | 0% of runs done] A_s0 epoch  98 (max 100) ( 4.0s) | train loss 0.867 acc 0.700 | holdout loss 0.987 acc 0.655 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:24:00] [run 1/6 | 0% of runs done] A_s0 epoch  99 (max 100) ( 4.0s) | train loss 0.868 acc 0.699 | holdout loss 0.987 acc 0.655 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:24:04] [run 1/6 | 0% of runs done] A_s0 epoch 100 (max 100) ( 4.0s) | train loss 0.867 acc 0.700 | holdout loss 0.988 acc 0.654 | lr 6.3e-05 | best 0.657 @ epoch 90
+[17:24:05]   A seed 0: 100 epochs in 406s (best epoch 90, holdout acc 0.6570)
+[17:24:06]   A_s0: holdout macro-F1 0.6563 | validation macro-F1 0.6632, accuracy 0.6636 | ECE 0.015 -> 0.020 (T=1.03)
+[17:24:07] [17% of runs done] finished A_s0
+[17:24:08] B0 seed 0: Plain mini-VGG (no BN, no augmentation, no dropout); 288,298 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[17:24:19] [run 2/6 | 17% of runs done] B0_s0 epoch   1 (max 100) (11.6s) | train loss 1.746 acc 0.357 | holdout loss 1.670 acc 0.403 | lr 1.0e-03 | best 0.403 @ epoch 1
+[17:24:28] [run 2/6 | 17% of runs done] B0_s0 epoch   2 (max 100) ( 8.8s) | train loss 1.287 acc 0.537 | holdout loss 1.260 acc 0.552 | lr 1.0e-03 | best 0.552 @ epoch 2
+[17:24:37] [run 2/6 | 17% of runs done] B0_s0 epoch   3 (max 100) ( 8.8s) | train loss 1.077 acc 0.617 | holdout loss 1.122 acc 0.611 | lr 1.0e-03 | best 0.611 @ epoch 3
+[17:24:46] [run 2/6 | 17% of runs done] B0_s0 epoch   4 (max 100) ( 8.8s) | train loss 0.923 acc 0.676 | holdout loss 0.975 acc 0.663 | lr 1.0e-03 | best 0.663 @ epoch 4
+[17:24:54] [run 2/6 | 17% of runs done] B0_s0 epoch   5 (max 100) ( 8.8s) | train loss 0.797 acc 0.723 | holdout loss 0.937 acc 0.665 | lr 1.0e-03 | best 0.665 @ epoch 5
+[17:25:03] [run 2/6 | 17% of runs done] B0_s0 epoch   6 (max 100) ( 8.8s) | train loss 0.693 acc 0.758 | holdout loss 0.885 acc 0.702 | lr 1.0e-03 | best 0.702 @ epoch 6
+[17:25:12] [run 2/6 | 17% of runs done] B0_s0 epoch   7 (max 100) ( 8.8s) | train loss 0.618 acc 0.785 | holdout loss 0.921 acc 0.700 | lr 1.0e-03 | best 0.702 @ epoch 6
+[17:25:21] [run 2/6 | 17% of runs done] B0_s0 epoch   8 (max 100) ( 8.8s) | train loss 0.550 acc 0.806 | holdout loss 0.746 acc 0.749 | lr 1.0e-03 | best 0.749 @ epoch 8
+[17:25:30] [run 2/6 | 17% of runs done] B0_s0 epoch   9 (max 100) ( 8.8s) | train loss 0.487 acc 0.829 | holdout loss 0.812 acc 0.728 | lr 1.0e-03 | best 0.749 @ epoch 8
+[17:25:39] [run 2/6 | 17% of runs done] B0_s0 epoch  10 (max 100) ( 8.8s) | train loss 0.428 acc 0.852 | holdout loss 0.773 acc 0.747 | lr 1.0e-03 | best 0.749 @ epoch 8
+[17:25:47] [run 2/6 | 17% of runs done] B0_s0 epoch  11 (max 100) ( 8.9s) | train loss 0.357 acc 0.877 | holdout loss 0.781 acc 0.755 | lr 1.0e-03 | best 0.755 @ epoch 11
+[17:25:56] [run 2/6 | 17% of runs done] B0_s0 epoch  12 (max 100) ( 8.8s) | train loss 0.317 acc 0.891 | holdout loss 0.800 acc 0.763 | lr 1.0e-03 | best 0.763 @ epoch 12
+[17:26:05] [run 2/6 | 17% of runs done] B0_s0 epoch  13 (max 100) ( 8.8s) | train loss 0.255 acc 0.912 | holdout loss 0.820 acc 0.759 | lr 5.0e-04 | best 0.763 @ epoch 12
+[17:26:14] [run 2/6 | 17% of runs done] B0_s0 epoch  14 (max 100) ( 8.8s) | train loss 0.131 acc 0.959 | holdout loss 0.885 acc 0.768 | lr 5.0e-04 | best 0.768 @ epoch 14
+[17:26:23] [run 2/6 | 17% of runs done] B0_s0 epoch  15 (max 100) ( 8.8s) | train loss 0.093 acc 0.972 | holdout loss 0.967 acc 0.767 | lr 5.0e-04 | best 0.768 @ epoch 14
+[17:26:32] [run 2/6 | 17% of runs done] B0_s0 epoch  16 (max 100) ( 8.8s) | train loss 0.071 acc 0.980 | holdout loss 1.006 acc 0.770 | lr 5.0e-04 | best 0.770 @ epoch 16
+[17:26:40] [run 2/6 | 17% of runs done] B0_s0 epoch  17 (max 100) ( 8.8s) | train loss 0.055 acc 0.985 | holdout loss 1.100 acc 0.768 | lr 5.0e-04 | best 0.770 @ epoch 16
+[17:26:49] [run 2/6 | 17% of runs done] B0_s0 epoch  18 (max 100) ( 8.8s) | train loss 0.050 acc 0.986 | holdout loss 1.107 acc 0.765 | lr 2.5e-04 | best 0.770 @ epoch 16
+[17:26:58] [run 2/6 | 17% of runs done] B0_s0 epoch  19 (max 100) ( 8.8s) | train loss 0.017 acc 0.998 | holdout loss 1.138 acc 0.778 | lr 2.5e-04 | best 0.778 @ epoch 19
+[17:27:07] [run 2/6 | 17% of runs done] B0_s0 epoch  20 (max 100) ( 8.8s) | train loss 0.009 acc 1.000 | holdout loss 1.199 acc 0.784 | lr 2.5e-04 | best 0.784 @ epoch 20
+[17:27:16] [run 2/6 | 17% of runs done] B0_s0 epoch  21 (max 100) ( 8.9s) | train loss 0.006 acc 1.000 | holdout loss 1.259 acc 0.781 | lr 2.5e-04 | best 0.784 @ epoch 20
+[17:27:24] [run 2/6 | 17% of runs done] B0_s0 epoch  22 (max 100) ( 8.8s) | train loss 0.004 acc 1.000 | holdout loss 1.301 acc 0.783 | lr 2.5e-04 | best 0.784 @ epoch 20
+[17:27:33] [run 2/6 | 17% of runs done] B0_s0 epoch  23 (max 100) ( 8.8s) | train loss 0.003 acc 1.000 | holdout loss 1.345 acc 0.784 | lr 1.3e-04 | best 0.784 @ epoch 23
+[17:27:42] [run 2/6 | 17% of runs done] B0_s0 epoch  24 (max 100) ( 8.8s) | train loss 0.002 acc 1.000 | holdout loss 1.362 acc 0.785 | lr 1.3e-04 | best 0.785 @ epoch 24
+[17:27:51] [run 2/6 | 17% of runs done] B0_s0 epoch  25 (max 100) ( 8.8s) | train loss 0.002 acc 1.000 | holdout loss 1.382 acc 0.786 | lr 1.3e-04 | best 0.786 @ epoch 25
+[17:28:00] [run 2/6 | 17% of runs done] B0_s0 epoch  26 (max 100) ( 8.8s) | train loss 0.002 acc 1.000 | holdout loss 1.410 acc 0.785 | lr 1.3e-04 | best 0.786 @ epoch 25
+[17:28:08] [run 2/6 | 17% of runs done] B0_s0 epoch  27 (max 100) ( 8.8s) | train loss 0.002 acc 1.000 | holdout loss 1.429 acc 0.784 | lr 1.3e-04 | best 0.786 @ epoch 25
+[17:28:17] [run 2/6 | 17% of runs done] B0_s0 epoch  28 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.449 acc 0.784 | lr 6.3e-05 | best 0.786 @ epoch 25
+[17:28:26] [run 2/6 | 17% of runs done] B0_s0 epoch  29 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.466 acc 0.784 | lr 6.3e-05 | best 0.786 @ epoch 25
+[17:28:35] [run 2/6 | 17% of runs done] B0_s0 epoch  30 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.479 acc 0.785 | lr 6.3e-05 | best 0.786 @ epoch 25
+[17:28:44] [run 2/6 | 17% of runs done] B0_s0 epoch  31 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.493 acc 0.784 | lr 6.3e-05 | best 0.786 @ epoch 25
+[17:28:52] [run 2/6 | 17% of runs done] B0_s0 epoch  32 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.506 acc 0.783 | lr 6.3e-05 | best 0.786 @ epoch 25
+[17:29:01] [run 2/6 | 17% of runs done] B0_s0 epoch  33 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.525 acc 0.786 | lr 3.1e-05 | best 0.786 @ epoch 25
+[17:29:10] [run 2/6 | 17% of runs done] B0_s0 epoch  34 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.528 acc 0.785 | lr 3.1e-05 | best 0.786 @ epoch 25
+[17:29:19] [run 2/6 | 17% of runs done] B0_s0 epoch  35 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.538 acc 0.785 | lr 3.1e-05 | best 0.786 @ epoch 25
+[17:29:28] [run 2/6 | 17% of runs done] B0_s0 epoch  36 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.548 acc 0.785 | lr 3.1e-05 | best 0.786 @ epoch 25
+[17:29:37] [run 2/6 | 17% of runs done] B0_s0 epoch  37 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.558 acc 0.783 | lr 3.1e-05 | best 0.786 @ epoch 25
+[17:29:45] [run 2/6 | 17% of runs done] B0_s0 epoch  38 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.565 acc 0.785 | lr 1.6e-05 | best 0.786 @ epoch 25
+[17:29:54] [run 2/6 | 17% of runs done] B0_s0 epoch  39 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.573 acc 0.785 | lr 1.6e-05 | best 0.786 @ epoch 25
+[17:30:03] [run 2/6 | 17% of runs done] B0_s0 epoch  40 (max 100) ( 8.8s) | train loss 0.001 acc 1.000 | holdout loss 1.579 acc 0.785 | lr 1.6e-05 | best 0.786 @ epoch 25
+[17:30:03]   B0 seed 0: 40 epochs in 355s (best epoch 25, holdout acc 0.7862)
+[17:30:06]   B0_s0: holdout macro-F1 0.7856 | validation macro-F1 0.7947, accuracy 0.7944 | ECE 0.156 -> 0.011 (T=4.03)
+[17:30:06] [33% of runs done] finished B0_s0
+[17:30:06] B1 seed 0: B0 + BatchNorm; 288,746 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[17:30:21] [run 3/6 | 33% of runs done] B1_s0 epoch   1 (max 100) (14.3s) | train loss 1.352 acc 0.514 | holdout loss 1.310 acc 0.538 | lr 1.0e-03 | best 0.538 @ epoch 1
+[17:30:35] [run 3/6 | 33% of runs done] B1_s0 epoch   2 (max 100) (14.2s) | train loss 0.955 acc 0.665 | holdout loss 1.232 acc 0.575 | lr 1.0e-03 | best 0.575 @ epoch 2
+[17:30:49] [run 3/6 | 33% of runs done] B1_s0 epoch   3 (max 100) (14.2s) | train loss 0.777 acc 0.730 | holdout loss 1.306 acc 0.570 | lr 1.0e-03 | best 0.575 @ epoch 2
+[17:31:03] [run 3/6 | 33% of runs done] B1_s0 epoch   4 (max 100) (14.2s) | train loss 0.661 acc 0.771 | holdout loss 1.320 acc 0.609 | lr 1.0e-03 | best 0.609 @ epoch 4
+[17:31:18] [run 3/6 | 33% of runs done] B1_s0 epoch   5 (max 100) (14.2s) | train loss 0.575 acc 0.804 | holdout loss 1.088 acc 0.655 | lr 1.0e-03 | best 0.655 @ epoch 5
+[17:31:32] [run 3/6 | 33% of runs done] B1_s0 epoch   6 (max 100) (14.2s) | train loss 0.500 acc 0.829 | holdout loss 0.840 acc 0.721 | lr 1.0e-03 | best 0.721 @ epoch 6
+[17:31:46] [run 3/6 | 33% of runs done] B1_s0 epoch   7 (max 100) (14.2s) | train loss 0.428 acc 0.856 | holdout loss 0.819 acc 0.733 | lr 1.0e-03 | best 0.733 @ epoch 7
+[17:32:00] [run 3/6 | 33% of runs done] B1_s0 epoch   8 (max 100) (14.2s) | train loss 0.373 acc 0.874 | holdout loss 1.075 acc 0.676 | lr 1.0e-03 | best 0.733 @ epoch 7
+[17:32:14] [run 3/6 | 33% of runs done] B1_s0 epoch   9 (max 100) (14.2s) | train loss 0.320 acc 0.894 | holdout loss 0.883 acc 0.726 | lr 1.0e-03 | best 0.733 @ epoch 7
+[17:32:29] [run 3/6 | 33% of runs done] B1_s0 epoch  10 (max 100) (14.2s) | train loss 0.280 acc 0.908 | holdout loss 0.984 acc 0.700 | lr 1.0e-03 | best 0.733 @ epoch 7
+[17:32:43] [run 3/6 | 33% of runs done] B1_s0 epoch  11 (max 100) (14.2s) | train loss 0.232 acc 0.925 | holdout loss 1.016 acc 0.700 | lr 1.0e-03 | best 0.733 @ epoch 7
+[17:32:57] [run 3/6 | 33% of runs done] B1_s0 epoch  12 (max 100) (14.2s) | train loss 0.187 acc 0.942 | holdout loss 1.449 acc 0.659 | lr 5.0e-04 | best 0.733 @ epoch 7
+[17:33:11] [run 3/6 | 33% of runs done] B1_s0 epoch  13 (max 100) (14.2s) | train loss 0.099 acc 0.977 | holdout loss 0.798 acc 0.754 | lr 5.0e-04 | best 0.754 @ epoch 13
+[17:33:25] [run 3/6 | 33% of runs done] B1_s0 epoch  14 (max 100) (14.2s) | train loss 0.069 acc 0.988 | holdout loss 0.809 acc 0.758 | lr 5.0e-04 | best 0.758 @ epoch 14
+[17:33:40] [run 3/6 | 33% of runs done] B1_s0 epoch  15 (max 100) (14.2s) | train loss 0.053 acc 0.993 | holdout loss 0.826 acc 0.768 | lr 5.0e-04 | best 0.768 @ epoch 15
+[17:33:54] [run 3/6 | 33% of runs done] B1_s0 epoch  16 (max 100) (14.2s) | train loss 0.044 acc 0.994 | holdout loss 0.895 acc 0.768 | lr 5.0e-04 | best 0.768 @ epoch 16
+[17:34:08] [run 3/6 | 33% of runs done] B1_s0 epoch  17 (max 100) (14.2s) | train loss 0.038 acc 0.995 | holdout loss 0.889 acc 0.767 | lr 5.0e-04 | best 0.768 @ epoch 16
+[17:34:22] [run 3/6 | 33% of runs done] B1_s0 epoch  18 (max 100) (14.2s) | train loss 0.033 acc 0.995 | holdout loss 0.969 acc 0.748 | lr 2.5e-04 | best 0.768 @ epoch 16
+[17:34:36] [run 3/6 | 33% of runs done] B1_s0 epoch  19 (max 100) (14.2s) | train loss 0.020 acc 0.999 | holdout loss 0.829 acc 0.785 | lr 2.5e-04 | best 0.785 @ epoch 19
+[17:34:51] [run 3/6 | 33% of runs done] B1_s0 epoch  20 (max 100) (14.2s) | train loss 0.013 acc 1.000 | holdout loss 0.857 acc 0.786 | lr 2.5e-04 | best 0.786 @ epoch 20
+[17:35:05] [run 3/6 | 33% of runs done] B1_s0 epoch  21 (max 100) (14.3s) | train loss 0.011 acc 1.000 | holdout loss 0.860 acc 0.792 | lr 2.5e-04 | best 0.792 @ epoch 21
+[17:35:19] [run 3/6 | 33% of runs done] B1_s0 epoch  22 (max 100) (14.2s) | train loss 0.010 acc 1.000 | holdout loss 0.877 acc 0.788 | lr 2.5e-04 | best 0.792 @ epoch 21
+[17:35:33] [run 3/6 | 33% of runs done] B1_s0 epoch  23 (max 100) (14.2s) | train loss 0.010 acc 1.000 | holdout loss 0.893 acc 0.778 | lr 1.3e-04 | best 0.792 @ epoch 21
+[17:35:48] [run 3/6 | 33% of runs done] B1_s0 epoch  24 (max 100) (14.2s) | train loss 0.007 acc 1.000 | holdout loss 0.850 acc 0.794 | lr 1.3e-04 | best 0.794 @ epoch 24
+[17:36:02] [run 3/6 | 33% of runs done] B1_s0 epoch  25 (max 100) (14.2s) | train loss 0.006 acc 1.000 | holdout loss 0.862 acc 0.793 | lr 1.3e-04 | best 0.794 @ epoch 24
+[17:36:16] [run 3/6 | 33% of runs done] B1_s0 epoch  26 (max 100) (14.2s) | train loss 0.006 acc 1.000 | holdout loss 0.871 acc 0.791 | lr 1.3e-04 | best 0.794 @ epoch 24
+[17:36:30] [run 3/6 | 33% of runs done] B1_s0 epoch  27 (max 100) (14.2s) | train loss 0.006 acc 1.000 | holdout loss 0.889 acc 0.794 | lr 1.3e-04 | best 0.794 @ epoch 27
+[17:36:44] [run 3/6 | 33% of runs done] B1_s0 epoch  28 (max 100) (14.2s) | train loss 0.005 acc 1.000 | holdout loss 0.894 acc 0.795 | lr 6.3e-05 | best 0.795 @ epoch 28
+[17:36:59] [run 3/6 | 33% of runs done] B1_s0 epoch  29 (max 100) (14.2s) | train loss 0.005 acc 1.000 | holdout loss 0.881 acc 0.797 | lr 6.3e-05 | best 0.797 @ epoch 29
+[17:37:13] [run 3/6 | 33% of runs done] B1_s0 epoch  30 (max 100) (14.2s) | train loss 0.004 acc 1.000 | holdout loss 0.885 acc 0.796 | lr 6.3e-05 | best 0.797 @ epoch 29
+[17:37:27] [run 3/6 | 33% of runs done] B1_s0 epoch  31 (max 100) (14.2s) | train loss 0.004 acc 1.000 | holdout loss 0.902 acc 0.792 | lr 6.3e-05 | best 0.797 @ epoch 29
+[17:37:41] [run 3/6 | 33% of runs done] B1_s0 epoch  32 (max 100) (14.2s) | train loss 0.004 acc 1.000 | holdout loss 0.913 acc 0.797 | lr 6.3e-05 | best 0.797 @ epoch 32
+[17:37:55] [run 3/6 | 33% of runs done] B1_s0 epoch  33 (max 100) (14.2s) | train loss 0.004 acc 1.000 | holdout loss 0.904 acc 0.798 | lr 3.1e-05 | best 0.798 @ epoch 33
+[17:38:10] [run 3/6 | 33% of runs done] B1_s0 epoch  34 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.906 acc 0.797 | lr 3.1e-05 | best 0.798 @ epoch 33
+[17:38:24] [run 3/6 | 33% of runs done] B1_s0 epoch  35 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.905 acc 0.797 | lr 3.1e-05 | best 0.798 @ epoch 33
+[17:38:38] [run 3/6 | 33% of runs done] B1_s0 epoch  36 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.919 acc 0.799 | lr 3.1e-05 | best 0.799 @ epoch 36
+[17:38:52] [run 3/6 | 33% of runs done] B1_s0 epoch  37 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.929 acc 0.793 | lr 3.1e-05 | best 0.799 @ epoch 36
+[17:39:06] [run 3/6 | 33% of runs done] B1_s0 epoch  38 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.923 acc 0.794 | lr 1.6e-05 | best 0.799 @ epoch 36
+[17:39:21] [run 3/6 | 33% of runs done] B1_s0 epoch  39 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.921 acc 0.799 | lr 1.6e-05 | best 0.799 @ epoch 36
+[17:39:35] [run 3/6 | 33% of runs done] B1_s0 epoch  40 (max 100) (14.3s) | train loss 0.003 acc 1.000 | holdout loss 0.920 acc 0.797 | lr 1.6e-05 | best 0.799 @ epoch 36
+[17:39:49] [run 3/6 | 33% of runs done] B1_s0 epoch  41 (max 100) (14.3s) | train loss 0.003 acc 1.000 | holdout loss 0.926 acc 0.797 | lr 1.6e-05 | best 0.799 @ epoch 36
+[17:40:03] [run 3/6 | 33% of runs done] B1_s0 epoch  42 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.926 acc 0.796 | lr 1.6e-05 | best 0.799 @ epoch 36
+[17:40:18] [run 3/6 | 33% of runs done] B1_s0 epoch  43 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.933 acc 0.794 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:40:32] [run 3/6 | 33% of runs done] B1_s0 epoch  44 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.928 acc 0.796 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:40:46] [run 3/6 | 33% of runs done] B1_s0 epoch  45 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.931 acc 0.797 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:41:00] [run 3/6 | 33% of runs done] B1_s0 epoch  46 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.932 acc 0.794 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:41:14] [run 3/6 | 33% of runs done] B1_s0 epoch  47 (max 100) (14.2s) | train loss 0.002 acc 1.000 | holdout loss 0.934 acc 0.794 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:41:29] [run 3/6 | 33% of runs done] B1_s0 epoch  48 (max 100) (14.2s) | train loss 0.003 acc 1.000 | holdout loss 0.935 acc 0.796 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:41:43] [run 3/6 | 33% of runs done] B1_s0 epoch  49 (max 100) (14.2s) | train loss 0.002 acc 1.000 | holdout loss 0.936 acc 0.796 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:41:57] [run 3/6 | 33% of runs done] B1_s0 epoch  50 (max 100) (14.2s) | train loss 0.002 acc 1.000 | holdout loss 0.943 acc 0.797 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:42:11] [run 3/6 | 33% of runs done] B1_s0 epoch  51 (max 100) (14.2s) | train loss 0.002 acc 1.000 | holdout loss 0.946 acc 0.794 | lr 1.0e-05 | best 0.799 @ epoch 36
+[17:42:11]   B1 seed 0: 51 epochs in 725s (best epoch 36, holdout acc 0.7990)
+[17:42:14]   B1_s0: holdout macro-F1 0.7991 | validation macro-F1 0.8016, accuracy 0.8017 | ECE 0.123 -> 0.008 (T=2.42)
+[17:42:14] [50% of runs done] finished B1_s0
+[17:42:14] B2 seed 0: B1 + augmentation; 288,746 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[17:42:30] [run 4/6 | 50% of runs done] B2_s0 epoch   1 (max 100) (15.5s) | train loss 1.424 acc 0.485 | holdout loss 1.353 acc 0.520 | lr 1.0e-03 | best 0.520 @ epoch 1
+[17:42:45] [run 4/6 | 50% of runs done] B2_s0 epoch   2 (max 100) (15.3s) | train loss 1.053 acc 0.628 | holdout loss 1.499 acc 0.507 | lr 1.0e-03 | best 0.520 @ epoch 1
+[17:43:00] [run 4/6 | 50% of runs done] B2_s0 epoch   3 (max 100) (15.4s) | train loss 0.896 acc 0.686 | holdout loss 1.019 acc 0.645 | lr 1.0e-03 | best 0.645 @ epoch 3
+[17:43:16] [run 4/6 | 50% of runs done] B2_s0 epoch   4 (max 100) (15.3s) | train loss 0.799 acc 0.720 | holdout loss 1.366 acc 0.583 | lr 1.0e-03 | best 0.645 @ epoch 3
+[17:43:31] [run 4/6 | 50% of runs done] B2_s0 epoch   5 (max 100) (15.3s) | train loss 0.725 acc 0.747 | holdout loss 0.782 acc 0.735 | lr 1.0e-03 | best 0.735 @ epoch 5
+[17:43:46] [run 4/6 | 50% of runs done] B2_s0 epoch   6 (max 100) (15.3s) | train loss 0.675 acc 0.764 | holdout loss 0.827 acc 0.712 | lr 1.0e-03 | best 0.735 @ epoch 5
+[17:44:02] [run 4/6 | 50% of runs done] B2_s0 epoch   7 (max 100) (15.3s) | train loss 0.625 acc 0.784 | holdout loss 1.338 acc 0.629 | lr 1.0e-03 | best 0.735 @ epoch 5
+[17:44:17] [run 4/6 | 50% of runs done] B2_s0 epoch   8 (max 100) (15.3s) | train loss 0.590 acc 0.798 | holdout loss 0.836 acc 0.727 | lr 1.0e-03 | best 0.735 @ epoch 5
+[17:44:32] [run 4/6 | 50% of runs done] B2_s0 epoch   9 (max 100) (15.4s) | train loss 0.557 acc 0.808 | holdout loss 0.733 acc 0.755 | lr 1.0e-03 | best 0.755 @ epoch 9
+[17:44:48] [run 4/6 | 50% of runs done] B2_s0 epoch  10 (max 100) (15.4s) | train loss 0.538 acc 0.815 | holdout loss 1.032 acc 0.688 | lr 1.0e-03 | best 0.755 @ epoch 9
+[17:45:03] [run 4/6 | 50% of runs done] B2_s0 epoch  11 (max 100) (15.4s) | train loss 0.509 acc 0.827 | holdout loss 0.815 acc 0.732 | lr 1.0e-03 | best 0.755 @ epoch 9
+[17:45:18] [run 4/6 | 50% of runs done] B2_s0 epoch  12 (max 100) (15.3s) | train loss 0.490 acc 0.829 | holdout loss 0.733 acc 0.761 | lr 1.0e-03 | best 0.761 @ epoch 12
+[17:45:34] [run 4/6 | 50% of runs done] B2_s0 epoch  13 (max 100) (15.3s) | train loss 0.471 acc 0.836 | holdout loss 0.615 acc 0.795 | lr 1.0e-03 | best 0.795 @ epoch 13
+[17:45:49] [run 4/6 | 50% of runs done] B2_s0 epoch  14 (max 100) (15.3s) | train loss 0.459 acc 0.841 | holdout loss 0.621 acc 0.790 | lr 1.0e-03 | best 0.795 @ epoch 13
+[17:46:04] [run 4/6 | 50% of runs done] B2_s0 epoch  15 (max 100) (15.3s) | train loss 0.431 acc 0.850 | holdout loss 0.670 acc 0.781 | lr 1.0e-03 | best 0.795 @ epoch 13
+[17:46:20] [run 4/6 | 50% of runs done] B2_s0 epoch  16 (max 100) (15.3s) | train loss 0.425 acc 0.854 | holdout loss 0.688 acc 0.775 | lr 1.0e-03 | best 0.795 @ epoch 13
+[17:46:35] [run 4/6 | 50% of runs done] B2_s0 epoch  17 (max 100) (15.3s) | train loss 0.406 acc 0.861 | holdout loss 0.557 acc 0.816 | lr 1.0e-03 | best 0.816 @ epoch 17
+[17:46:50] [run 4/6 | 50% of runs done] B2_s0 epoch  18 (max 100) (15.3s) | train loss 0.398 acc 0.861 | holdout loss 0.715 acc 0.777 | lr 1.0e-03 | best 0.816 @ epoch 17
+[17:47:06] [run 4/6 | 50% of runs done] B2_s0 epoch  19 (max 100) (15.4s) | train loss 0.387 acc 0.865 | holdout loss 0.544 acc 0.823 | lr 1.0e-03 | best 0.823 @ epoch 19
+[17:47:21] [run 4/6 | 50% of runs done] B2_s0 epoch  20 (max 100) (15.4s) | train loss 0.369 acc 0.872 | holdout loss 0.593 acc 0.802 | lr 1.0e-03 | best 0.823 @ epoch 19
+[17:47:37] [run 4/6 | 50% of runs done] B2_s0 epoch  21 (max 100) (15.4s) | train loss 0.359 acc 0.873 | holdout loss 0.559 acc 0.816 | lr 1.0e-03 | best 0.823 @ epoch 19
+[17:47:52] [run 4/6 | 50% of runs done] B2_s0 epoch  22 (max 100) (15.4s) | train loss 0.346 acc 0.880 | holdout loss 0.588 acc 0.809 | lr 1.0e-03 | best 0.823 @ epoch 19
+[17:48:07] [run 4/6 | 50% of runs done] B2_s0 epoch  23 (max 100) (15.3s) | train loss 0.338 acc 0.884 | holdout loss 0.623 acc 0.789 | lr 1.0e-03 | best 0.823 @ epoch 19
+[17:48:23] [run 4/6 | 50% of runs done] B2_s0 epoch  24 (max 100) (15.3s) | train loss 0.334 acc 0.882 | holdout loss 0.726 acc 0.785 | lr 5.0e-04 | best 0.823 @ epoch 19
+[17:48:38] [run 4/6 | 50% of runs done] B2_s0 epoch  25 (max 100) (15.4s) | train loss 0.287 acc 0.902 | holdout loss 0.491 acc 0.844 | lr 5.0e-04 | best 0.844 @ epoch 25
+[17:48:53] [run 4/6 | 50% of runs done] B2_s0 epoch  26 (max 100) (15.3s) | train loss 0.268 acc 0.909 | holdout loss 0.524 acc 0.831 | lr 5.0e-04 | best 0.844 @ epoch 25
+[17:49:09] [run 4/6 | 50% of runs done] B2_s0 epoch  27 (max 100) (15.3s) | train loss 0.268 acc 0.907 | holdout loss 0.475 acc 0.848 | lr 5.0e-04 | best 0.848 @ epoch 27
+[17:49:24] [run 4/6 | 50% of runs done] B2_s0 epoch  28 (max 100) (15.3s) | train loss 0.263 acc 0.908 | holdout loss 0.451 acc 0.854 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:49:39] [run 4/6 | 50% of runs done] B2_s0 epoch  29 (max 100) (15.4s) | train loss 0.255 acc 0.913 | holdout loss 0.534 acc 0.829 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:49:55] [run 4/6 | 50% of runs done] B2_s0 epoch  30 (max 100) (15.3s) | train loss 0.251 acc 0.912 | holdout loss 0.510 acc 0.840 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:50:10] [run 4/6 | 50% of runs done] B2_s0 epoch  31 (max 100) (15.4s) | train loss 0.245 acc 0.914 | holdout loss 0.450 acc 0.853 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:50:25] [run 4/6 | 50% of runs done] B2_s0 epoch  32 (max 100) (15.3s) | train loss 0.240 acc 0.916 | holdout loss 0.478 acc 0.846 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:50:41] [run 4/6 | 50% of runs done] B2_s0 epoch  33 (max 100) (15.3s) | train loss 0.238 acc 0.916 | holdout loss 0.657 acc 0.819 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:50:56] [run 4/6 | 50% of runs done] B2_s0 epoch  34 (max 100) (15.3s) | train loss 0.230 acc 0.918 | holdout loss 0.525 acc 0.842 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:51:11] [run 4/6 | 50% of runs done] B2_s0 epoch  35 (max 100) (15.3s) | train loss 0.227 acc 0.923 | holdout loss 0.553 acc 0.834 | lr 5.0e-04 | best 0.854 @ epoch 28
+[17:51:27] [run 4/6 | 50% of runs done] B2_s0 epoch  36 (max 100) (15.3s) | train loss 0.223 acc 0.922 | holdout loss 0.506 acc 0.847 | lr 2.5e-04 | best 0.854 @ epoch 28
+[17:51:42] [run 4/6 | 50% of runs done] B2_s0 epoch  37 (max 100) (15.3s) | train loss 0.202 acc 0.931 | holdout loss 0.442 acc 0.862 | lr 2.5e-04 | best 0.862 @ epoch 37
+[17:51:57] [run 4/6 | 50% of runs done] B2_s0 epoch  38 (max 100) (15.3s) | train loss 0.194 acc 0.934 | holdout loss 0.447 acc 0.864 | lr 2.5e-04 | best 0.864 @ epoch 38
+[17:52:13] [run 4/6 | 50% of runs done] B2_s0 epoch  39 (max 100) (15.4s) | train loss 0.194 acc 0.934 | holdout loss 0.501 acc 0.850 | lr 2.5e-04 | best 0.864 @ epoch 38
+[17:52:28] [run 4/6 | 50% of runs done] B2_s0 epoch  40 (max 100) (15.3s) | train loss 0.188 acc 0.935 | holdout loss 0.447 acc 0.860 | lr 2.5e-04 | best 0.864 @ epoch 38
+[17:52:44] [run 4/6 | 50% of runs done] B2_s0 epoch  41 (max 100) (15.4s) | train loss 0.184 acc 0.935 | holdout loss 0.467 acc 0.858 | lr 2.5e-04 | best 0.864 @ epoch 38
+[17:52:59] [run 4/6 | 50% of runs done] B2_s0 epoch  42 (max 100) (15.3s) | train loss 0.183 acc 0.937 | holdout loss 0.443 acc 0.864 | lr 1.3e-04 | best 0.864 @ epoch 38
+[17:53:14] [run 4/6 | 50% of runs done] B2_s0 epoch  43 (max 100) (15.3s) | train loss 0.172 acc 0.941 | holdout loss 0.436 acc 0.868 | lr 1.3e-04 | best 0.868 @ epoch 43
+[17:53:30] [run 4/6 | 50% of runs done] B2_s0 epoch  44 (max 100) (15.4s) | train loss 0.170 acc 0.942 | holdout loss 0.430 acc 0.871 | lr 1.3e-04 | best 0.871 @ epoch 44
+[17:53:45] [run 4/6 | 50% of runs done] B2_s0 epoch  45 (max 100) (15.3s) | train loss 0.167 acc 0.944 | holdout loss 0.443 acc 0.868 | lr 1.3e-04 | best 0.871 @ epoch 44
+[17:54:00] [run 4/6 | 50% of runs done] B2_s0 epoch  46 (max 100) (15.3s) | train loss 0.165 acc 0.944 | holdout loss 0.455 acc 0.859 | lr 1.3e-04 | best 0.871 @ epoch 44
+[17:54:16] [run 4/6 | 50% of runs done] B2_s0 epoch  47 (max 100) (15.3s) | train loss 0.163 acc 0.946 | holdout loss 0.430 acc 0.870 | lr 1.3e-04 | best 0.871 @ epoch 44
+[17:54:31] [run 4/6 | 50% of runs done] B2_s0 epoch  48 (max 100) (15.3s) | train loss 0.161 acc 0.945 | holdout loss 0.433 acc 0.868 | lr 1.3e-04 | best 0.871 @ epoch 44
+[17:54:46] [run 4/6 | 50% of runs done] B2_s0 epoch  49 (max 100) (15.3s) | train loss 0.159 acc 0.946 | holdout loss 0.436 acc 0.869 | lr 1.3e-04 | best 0.871 @ epoch 44
+[17:55:02] [run 4/6 | 50% of runs done] B2_s0 epoch  50 (max 100) (15.3s) | train loss 0.156 acc 0.947 | holdout loss 0.429 acc 0.875 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:55:17] [run 4/6 | 50% of runs done] B2_s0 epoch  51 (max 100) (15.4s) | train loss 0.157 acc 0.946 | holdout loss 0.449 acc 0.864 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:55:32] [run 4/6 | 50% of runs done] B2_s0 epoch  52 (max 100) (15.3s) | train loss 0.157 acc 0.946 | holdout loss 0.441 acc 0.862 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:55:48] [run 4/6 | 50% of runs done] B2_s0 epoch  53 (max 100) (15.3s) | train loss 0.153 acc 0.949 | holdout loss 0.460 acc 0.867 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:56:03] [run 4/6 | 50% of runs done] B2_s0 epoch  54 (max 100) (15.4s) | train loss 0.154 acc 0.947 | holdout loss 0.428 acc 0.867 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:56:18] [run 4/6 | 50% of runs done] B2_s0 epoch  55 (max 100) (15.3s) | train loss 0.157 acc 0.947 | holdout loss 0.432 acc 0.868 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:56:34] [run 4/6 | 50% of runs done] B2_s0 epoch  56 (max 100) (15.4s) | train loss 0.151 acc 0.948 | holdout loss 0.445 acc 0.862 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:56:49] [run 4/6 | 50% of runs done] B2_s0 epoch  57 (max 100) (15.3s) | train loss 0.155 acc 0.947 | holdout loss 0.444 acc 0.866 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:57:04] [run 4/6 | 50% of runs done] B2_s0 epoch  58 (max 100) (15.3s) | train loss 0.147 acc 0.951 | holdout loss 0.443 acc 0.867 | lr 1.3e-04 | best 0.875 @ epoch 50
+[17:57:20] [run 4/6 | 50% of runs done] B2_s0 epoch  59 (max 100) (15.3s) | train loss 0.149 acc 0.949 | holdout loss 0.432 acc 0.868 | lr 6.3e-05 | best 0.875 @ epoch 50
+[17:57:35] [run 4/6 | 50% of runs done] B2_s0 epoch  60 (max 100) (15.3s) | train loss 0.144 acc 0.952 | holdout loss 0.436 acc 0.865 | lr 6.3e-05 | best 0.875 @ epoch 50
+[17:57:50] [run 4/6 | 50% of runs done] B2_s0 epoch  61 (max 100) (15.4s) | train loss 0.141 acc 0.952 | holdout loss 0.447 acc 0.863 | lr 6.3e-05 | best 0.875 @ epoch 50
+[17:58:06] [run 4/6 | 50% of runs done] B2_s0 epoch  62 (max 100) (15.3s) | train loss 0.137 acc 0.955 | holdout loss 0.427 acc 0.868 | lr 6.3e-05 | best 0.875 @ epoch 50
+[17:58:21] [run 4/6 | 50% of runs done] B2_s0 epoch  63 (max 100) (15.3s) | train loss 0.135 acc 0.955 | holdout loss 0.435 acc 0.868 | lr 6.3e-05 | best 0.875 @ epoch 50
+[17:58:36] [run 4/6 | 50% of runs done] B2_s0 epoch  64 (max 100) (15.3s) | train loss 0.136 acc 0.954 | holdout loss 0.434 acc 0.871 | lr 6.3e-05 | best 0.875 @ epoch 50
+[17:58:52] [run 4/6 | 50% of runs done] B2_s0 epoch  65 (max 100) (15.3s) | train loss 0.137 acc 0.954 | holdout loss 0.436 acc 0.866 | lr 6.3e-05 | best 0.875 @ epoch 50
+[17:58:52]   B2 seed 0: 65 epochs in 998s (best epoch 50, holdout acc 0.8750)
+[17:58:54]   B2_s0: holdout macro-F1 0.8746 | validation macro-F1 0.8740, accuracy 0.8745 | ECE 0.045 -> 0.010 (T=1.50)
+[17:58:54] [67% of runs done] finished B2_s0
+[17:58:55] B3 seed 0: B2 + dropout (full model); 288,746 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[17:59:11] [run 5/6 | 67% of runs done] B3_s0 epoch   1 (max 100) (16.9s) | train loss 1.590 acc 0.416 | holdout loss 1.448 acc 0.488 | lr 1.0e-03 | best 0.488 @ epoch 1
+[17:59:28] [run 5/6 | 67% of runs done] B3_s0 epoch   2 (max 100) (16.8s) | train loss 1.233 acc 0.557 | holdout loss 1.352 acc 0.527 | lr 1.0e-03 | best 0.527 @ epoch 2
+[17:59:45] [run 5/6 | 67% of runs done] B3_s0 epoch   3 (max 100) (16.9s) | train loss 1.084 acc 0.614 | holdout loss 1.012 acc 0.643 | lr 1.0e-03 | best 0.643 @ epoch 3
+[18:00:02] [run 5/6 | 67% of runs done] B3_s0 epoch   4 (max 100) (17.1s) | train loss 1.005 acc 0.644 | holdout loss 1.086 acc 0.609 | lr 1.0e-03 | best 0.643 @ epoch 3
+[18:00:19] [run 5/6 | 67% of runs done] B3_s0 epoch   5 (max 100) (16.8s) | train loss 0.931 acc 0.669 | holdout loss 0.912 acc 0.678 | lr 1.0e-03 | best 0.678 @ epoch 5
+[18:00:36] [run 5/6 | 67% of runs done] B3_s0 epoch   6 (max 100) (16.7s) | train loss 0.878 acc 0.689 | holdout loss 0.829 acc 0.708 | lr 1.0e-03 | best 0.708 @ epoch 6
+[18:00:52] [run 5/6 | 67% of runs done] B3_s0 epoch   7 (max 100) (16.7s) | train loss 0.830 acc 0.708 | holdout loss 0.888 acc 0.692 | lr 1.0e-03 | best 0.708 @ epoch 6
+[18:01:09] [run 5/6 | 67% of runs done] B3_s0 epoch   8 (max 100) (16.8s) | train loss 0.786 acc 0.725 | holdout loss 0.876 acc 0.692 | lr 1.0e-03 | best 0.708 @ epoch 6
+[18:01:26] [run 5/6 | 67% of runs done] B3_s0 epoch   9 (max 100) (16.8s) | train loss 0.747 acc 0.738 | holdout loss 0.740 acc 0.747 | lr 1.0e-03 | best 0.747 @ epoch 9
+[18:01:43] [run 5/6 | 67% of runs done] B3_s0 epoch  10 (max 100) (16.8s) | train loss 0.724 acc 0.743 | holdout loss 0.780 acc 0.724 | lr 1.0e-03 | best 0.747 @ epoch 9
+[18:02:00] [run 5/6 | 67% of runs done] B3_s0 epoch  11 (max 100) (16.8s) | train loss 0.700 acc 0.756 | holdout loss 0.698 acc 0.755 | lr 1.0e-03 | best 0.755 @ epoch 11
+[18:02:16] [run 5/6 | 67% of runs done] B3_s0 epoch  12 (max 100) (16.7s) | train loss 0.673 acc 0.765 | holdout loss 0.811 acc 0.728 | lr 1.0e-03 | best 0.755 @ epoch 11
+[18:02:33] [run 5/6 | 67% of runs done] B3_s0 epoch  13 (max 100) (16.8s) | train loss 0.657 acc 0.770 | holdout loss 0.651 acc 0.783 | lr 1.0e-03 | best 0.783 @ epoch 13
+[18:02:50] [run 5/6 | 67% of runs done] B3_s0 epoch  14 (max 100) (16.8s) | train loss 0.635 acc 0.779 | holdout loss 0.672 acc 0.770 | lr 1.0e-03 | best 0.783 @ epoch 13
+[18:03:07] [run 5/6 | 67% of runs done] B3_s0 epoch  15 (max 100) (16.8s) | train loss 0.613 acc 0.786 | holdout loss 0.692 acc 0.762 | lr 1.0e-03 | best 0.783 @ epoch 13
+[18:03:23] [run 5/6 | 67% of runs done] B3_s0 epoch  16 (max 100) (16.7s) | train loss 0.602 acc 0.790 | holdout loss 0.622 acc 0.785 | lr 1.0e-03 | best 0.785 @ epoch 16
+[18:03:40] [run 5/6 | 67% of runs done] B3_s0 epoch  17 (max 100) (16.8s) | train loss 0.588 acc 0.795 | holdout loss 0.647 acc 0.775 | lr 1.0e-03 | best 0.785 @ epoch 16
+[18:03:57] [run 5/6 | 67% of runs done] B3_s0 epoch  18 (max 100) (16.9s) | train loss 0.570 acc 0.801 | holdout loss 0.628 acc 0.780 | lr 1.0e-03 | best 0.785 @ epoch 16
+[18:04:14] [run 5/6 | 67% of runs done] B3_s0 epoch  19 (max 100) (17.1s) | train loss 0.562 acc 0.801 | holdout loss 0.611 acc 0.789 | lr 1.0e-03 | best 0.789 @ epoch 19
+[18:04:32] [run 5/6 | 67% of runs done] B3_s0 epoch  20 (max 100) (18.3s) | train loss 0.551 acc 0.808 | holdout loss 0.605 acc 0.797 | lr 1.0e-03 | best 0.797 @ epoch 20
+[18:04:50] [run 5/6 | 67% of runs done] B3_s0 epoch  21 (max 100) (18.0s) | train loss 0.541 acc 0.812 | holdout loss 0.561 acc 0.800 | lr 1.0e-03 | best 0.800 @ epoch 21
+[18:05:09] [run 5/6 | 67% of runs done] B3_s0 epoch  22 (max 100) (18.2s) | train loss 0.532 acc 0.814 | holdout loss 0.579 acc 0.805 | lr 1.0e-03 | best 0.805 @ epoch 22
+[18:05:25] [run 5/6 | 67% of runs done] B3_s0 epoch  23 (max 100) (16.8s) | train loss 0.519 acc 0.820 | holdout loss 0.546 acc 0.820 | lr 1.0e-03 | best 0.820 @ epoch 23
+[18:05:42] [run 5/6 | 67% of runs done] B3_s0 epoch  24 (max 100) (16.8s) | train loss 0.514 acc 0.820 | holdout loss 0.534 acc 0.811 | lr 1.0e-03 | best 0.820 @ epoch 23
+[18:05:59] [run 5/6 | 67% of runs done] B3_s0 epoch  25 (max 100) (16.7s) | train loss 0.506 acc 0.825 | holdout loss 0.586 acc 0.795 | lr 1.0e-03 | best 0.820 @ epoch 23
+[18:06:16] [run 5/6 | 67% of runs done] B3_s0 epoch  26 (max 100) (16.8s) | train loss 0.495 acc 0.828 | holdout loss 0.543 acc 0.816 | lr 1.0e-03 | best 0.820 @ epoch 23
+[18:06:32] [run 5/6 | 67% of runs done] B3_s0 epoch  27 (max 100) (16.8s) | train loss 0.489 acc 0.828 | holdout loss 0.493 acc 0.824 | lr 1.0e-03 | best 0.824 @ epoch 27
+[18:06:49] [run 5/6 | 67% of runs done] B3_s0 epoch  28 (max 100) (16.8s) | train loss 0.476 acc 0.831 | holdout loss 0.490 acc 0.829 | lr 1.0e-03 | best 0.829 @ epoch 28
+[18:07:06] [run 5/6 | 67% of runs done] B3_s0 epoch  29 (max 100) (16.8s) | train loss 0.472 acc 0.838 | holdout loss 0.579 acc 0.808 | lr 1.0e-03 | best 0.829 @ epoch 28
+[18:07:23] [run 5/6 | 67% of runs done] B3_s0 epoch  30 (max 100) (16.8s) | train loss 0.468 acc 0.835 | holdout loss 0.495 acc 0.822 | lr 1.0e-03 | best 0.829 @ epoch 28
+[18:07:40] [run 5/6 | 67% of runs done] B3_s0 epoch  31 (max 100) (16.9s) | train loss 0.465 acc 0.838 | holdout loss 0.555 acc 0.820 | lr 1.0e-03 | best 0.829 @ epoch 28
+[18:07:56] [run 5/6 | 67% of runs done] B3_s0 epoch  32 (max 100) (16.8s) | train loss 0.450 acc 0.843 | holdout loss 0.570 acc 0.808 | lr 1.0e-03 | best 0.829 @ epoch 28
+[18:08:13] [run 5/6 | 67% of runs done] B3_s0 epoch  33 (max 100) (16.8s) | train loss 0.448 acc 0.845 | holdout loss 0.586 acc 0.800 | lr 5.0e-04 | best 0.829 @ epoch 28
+[18:08:30] [run 5/6 | 67% of runs done] B3_s0 epoch  34 (max 100) (16.8s) | train loss 0.417 acc 0.855 | holdout loss 0.449 acc 0.840 | lr 5.0e-04 | best 0.840 @ epoch 34
+[18:08:47] [run 5/6 | 67% of runs done] B3_s0 epoch  35 (max 100) (16.8s) | train loss 0.407 acc 0.858 | holdout loss 0.508 acc 0.835 | lr 5.0e-04 | best 0.840 @ epoch 34
+[18:09:03] [run 5/6 | 67% of runs done] B3_s0 epoch  36 (max 100) (16.7s) | train loss 0.399 acc 0.861 | holdout loss 0.454 acc 0.840 | lr 5.0e-04 | best 0.840 @ epoch 34
+[18:09:20] [run 5/6 | 67% of runs done] B3_s0 epoch  37 (max 100) (16.7s) | train loss 0.409 acc 0.857 | holdout loss 0.412 acc 0.855 | lr 5.0e-04 | best 0.855 @ epoch 37
+[18:09:37] [run 5/6 | 67% of runs done] B3_s0 epoch  38 (max 100) (16.8s) | train loss 0.398 acc 0.859 | holdout loss 0.427 acc 0.853 | lr 5.0e-04 | best 0.855 @ epoch 37
+[18:09:54] [run 5/6 | 67% of runs done] B3_s0 epoch  39 (max 100) (16.7s) | train loss 0.399 acc 0.860 | holdout loss 0.425 acc 0.854 | lr 5.0e-04 | best 0.855 @ epoch 37
+[18:10:10] [run 5/6 | 67% of runs done] B3_s0 epoch  40 (max 100) (16.7s) | train loss 0.390 acc 0.863 | holdout loss 0.423 acc 0.852 | lr 5.0e-04 | best 0.855 @ epoch 37
+[18:10:27] [run 5/6 | 67% of runs done] B3_s0 epoch  41 (max 100) (16.8s) | train loss 0.390 acc 0.863 | holdout loss 0.482 acc 0.837 | lr 5.0e-04 | best 0.855 @ epoch 37
+[18:10:44] [run 5/6 | 67% of runs done] B3_s0 epoch  42 (max 100) (16.8s) | train loss 0.388 acc 0.864 | holdout loss 0.436 acc 0.855 | lr 2.5e-04 | best 0.855 @ epoch 37
+[18:11:01] [run 5/6 | 67% of runs done] B3_s0 epoch  43 (max 100) (16.8s) | train loss 0.372 acc 0.869 | holdout loss 0.418 acc 0.855 | lr 2.5e-04 | best 0.855 @ epoch 43
+[18:11:18] [run 5/6 | 67% of runs done] B3_s0 epoch  44 (max 100) (16.9s) | train loss 0.364 acc 0.872 | holdout loss 0.417 acc 0.859 | lr 2.5e-04 | best 0.859 @ epoch 44
+[18:11:35] [run 5/6 | 67% of runs done] B3_s0 epoch  45 (max 100) (17.4s) | train loss 0.363 acc 0.872 | holdout loss 0.402 acc 0.865 | lr 2.5e-04 | best 0.865 @ epoch 45
+[18:11:52] [run 5/6 | 67% of runs done] B3_s0 epoch  46 (max 100) (17.2s) | train loss 0.360 acc 0.872 | holdout loss 0.423 acc 0.854 | lr 2.5e-04 | best 0.865 @ epoch 45
+[18:12:09] [run 5/6 | 67% of runs done] B3_s0 epoch  47 (max 100) (17.1s) | train loss 0.359 acc 0.874 | holdout loss 0.418 acc 0.855 | lr 2.5e-04 | best 0.865 @ epoch 45
+[18:12:27] [run 5/6 | 67% of runs done] B3_s0 epoch  48 (max 100) (17.3s) | train loss 0.355 acc 0.875 | holdout loss 0.410 acc 0.862 | lr 2.5e-04 | best 0.865 @ epoch 45
+[18:12:44] [run 5/6 | 67% of runs done] B3_s0 epoch  49 (max 100) (17.0s) | train loss 0.353 acc 0.876 | holdout loss 0.415 acc 0.858 | lr 2.5e-04 | best 0.865 @ epoch 45
+[18:13:01] [run 5/6 | 67% of runs done] B3_s0 epoch  50 (max 100) (16.8s) | train loss 0.347 acc 0.878 | holdout loss 0.414 acc 0.859 | lr 1.3e-04 | best 0.865 @ epoch 45
+[18:13:17] [run 5/6 | 67% of runs done] B3_s0 epoch  51 (max 100) (16.8s) | train loss 0.343 acc 0.880 | holdout loss 0.412 acc 0.858 | lr 1.3e-04 | best 0.865 @ epoch 45
+[18:13:34] [run 5/6 | 67% of runs done] B3_s0 epoch  52 (max 100) (16.8s) | train loss 0.341 acc 0.879 | holdout loss 0.402 acc 0.863 | lr 1.3e-04 | best 0.865 @ epoch 45
+[18:13:51] [run 5/6 | 67% of runs done] B3_s0 epoch  53 (max 100) (16.8s) | train loss 0.340 acc 0.879 | holdout loss 0.426 acc 0.857 | lr 1.3e-04 | best 0.865 @ epoch 45
+[18:14:08] [run 5/6 | 67% of runs done] B3_s0 epoch  54 (max 100) (16.8s) | train loss 0.339 acc 0.880 | holdout loss 0.398 acc 0.866 | lr 1.3e-04 | best 0.866 @ epoch 54
+[18:14:24] [run 5/6 | 67% of runs done] B3_s0 epoch  55 (max 100) (16.8s) | train loss 0.342 acc 0.879 | holdout loss 0.403 acc 0.863 | lr 1.3e-04 | best 0.866 @ epoch 54
+[18:14:41] [run 5/6 | 67% of runs done] B3_s0 epoch  56 (max 100) (16.8s) | train loss 0.343 acc 0.879 | holdout loss 0.414 acc 0.860 | lr 1.3e-04 | best 0.866 @ epoch 54
+[18:14:58] [run 5/6 | 67% of runs done] B3_s0 epoch  57 (max 100) (16.8s) | train loss 0.336 acc 0.881 | holdout loss 0.397 acc 0.867 | lr 1.3e-04 | best 0.867 @ epoch 57
+[18:15:15] [run 5/6 | 67% of runs done] B3_s0 epoch  58 (max 100) (16.8s) | train loss 0.334 acc 0.883 | holdout loss 0.408 acc 0.862 | lr 1.3e-04 | best 0.867 @ epoch 57
+[18:15:32] [run 5/6 | 67% of runs done] B3_s0 epoch  59 (max 100) (16.8s) | train loss 0.337 acc 0.882 | holdout loss 0.401 acc 0.864 | lr 1.3e-04 | best 0.867 @ epoch 57
+[18:15:48] [run 5/6 | 67% of runs done] B3_s0 epoch  60 (max 100) (16.8s) | train loss 0.335 acc 0.882 | holdout loss 0.403 acc 0.865 | lr 1.3e-04 | best 0.867 @ epoch 57
+[18:16:05] [run 5/6 | 67% of runs done] B3_s0 epoch  61 (max 100) (16.8s) | train loss 0.332 acc 0.882 | holdout loss 0.399 acc 0.867 | lr 1.3e-04 | best 0.867 @ epoch 57
+[18:16:22] [run 5/6 | 67% of runs done] B3_s0 epoch  62 (max 100) (16.8s) | train loss 0.329 acc 0.884 | holdout loss 0.409 acc 0.862 | lr 6.3e-05 | best 0.867 @ epoch 57
+[18:16:39] [run 5/6 | 67% of runs done] B3_s0 epoch  63 (max 100) (16.8s) | train loss 0.326 acc 0.883 | holdout loss 0.399 acc 0.867 | lr 6.3e-05 | best 0.867 @ epoch 57
+[18:16:56] [run 5/6 | 67% of runs done] B3_s0 epoch  64 (max 100) (16.8s) | train loss 0.325 acc 0.886 | holdout loss 0.407 acc 0.863 | lr 6.3e-05 | best 0.867 @ epoch 57
+[18:17:13] [run 5/6 | 67% of runs done] B3_s0 epoch  65 (max 100) (16.9s) | train loss 0.323 acc 0.886 | holdout loss 0.404 acc 0.864 | lr 6.3e-05 | best 0.867 @ epoch 57
+[18:17:29] [run 5/6 | 67% of runs done] B3_s0 epoch  66 (max 100) (16.8s) | train loss 0.323 acc 0.885 | holdout loss 0.396 acc 0.868 | lr 6.3e-05 | best 0.868 @ epoch 66
+[18:17:46] [run 5/6 | 67% of runs done] B3_s0 epoch  67 (max 100) (16.8s) | train loss 0.329 acc 0.883 | holdout loss 0.395 acc 0.868 | lr 6.3e-05 | best 0.868 @ epoch 66
+[18:18:03] [run 5/6 | 67% of runs done] B3_s0 epoch  68 (max 100) (16.8s) | train loss 0.327 acc 0.887 | holdout loss 0.404 acc 0.866 | lr 6.3e-05 | best 0.868 @ epoch 66
+[18:18:20] [run 5/6 | 67% of runs done] B3_s0 epoch  69 (max 100) (16.8s) | train loss 0.329 acc 0.883 | holdout loss 0.404 acc 0.863 | lr 6.3e-05 | best 0.868 @ epoch 66
+[18:18:37] [run 5/6 | 67% of runs done] B3_s0 epoch  70 (max 100) (16.8s) | train loss 0.323 acc 0.888 | holdout loss 0.398 acc 0.866 | lr 6.3e-05 | best 0.868 @ epoch 66
+[18:18:53] [run 5/6 | 67% of runs done] B3_s0 epoch  71 (max 100) (16.8s) | train loss 0.321 acc 0.888 | holdout loss 0.401 acc 0.866 | lr 6.3e-05 | best 0.868 @ epoch 66
+[18:19:10] [run 5/6 | 67% of runs done] B3_s0 epoch  72 (max 100) (16.8s) | train loss 0.319 acc 0.887 | holdout loss 0.398 acc 0.869 | lr 3.1e-05 | best 0.869 @ epoch 72
+[18:19:27] [run 5/6 | 67% of runs done] B3_s0 epoch  73 (max 100) (16.8s) | train loss 0.320 acc 0.887 | holdout loss 0.398 acc 0.868 | lr 3.1e-05 | best 0.869 @ epoch 72
+[18:19:44] [run 5/6 | 67% of runs done] B3_s0 epoch  74 (max 100) (16.8s) | train loss 0.322 acc 0.884 | holdout loss 0.400 acc 0.865 | lr 3.1e-05 | best 0.869 @ epoch 72
+[18:20:01] [run 5/6 | 67% of runs done] B3_s0 epoch  75 (max 100) (16.8s) | train loss 0.320 acc 0.887 | holdout loss 0.398 acc 0.867 | lr 3.1e-05 | best 0.869 @ epoch 72
+[18:20:17] [run 5/6 | 67% of runs done] B3_s0 epoch  76 (max 100) (16.8s) | train loss 0.320 acc 0.888 | holdout loss 0.396 acc 0.868 | lr 3.1e-05 | best 0.869 @ epoch 72
+[18:20:34] [run 5/6 | 67% of runs done] B3_s0 epoch  77 (max 100) (16.8s) | train loss 0.317 acc 0.889 | holdout loss 0.395 acc 0.866 | lr 1.6e-05 | best 0.869 @ epoch 72
+[18:20:51] [run 5/6 | 67% of runs done] B3_s0 epoch  78 (max 100) (16.8s) | train loss 0.319 acc 0.888 | holdout loss 0.395 acc 0.869 | lr 1.6e-05 | best 0.869 @ epoch 72
+[18:21:08] [run 5/6 | 67% of runs done] B3_s0 epoch  79 (max 100) (16.8s) | train loss 0.323 acc 0.886 | holdout loss 0.397 acc 0.867 | lr 1.6e-05 | best 0.869 @ epoch 72
+[18:21:24] [run 5/6 | 67% of runs done] B3_s0 epoch  80 (max 100) (16.8s) | train loss 0.317 acc 0.889 | holdout loss 0.396 acc 0.868 | lr 1.6e-05 | best 0.869 @ epoch 72
+[18:21:41] [run 5/6 | 67% of runs done] B3_s0 epoch  81 (max 100) (16.8s) | train loss 0.315 acc 0.889 | holdout loss 0.398 acc 0.867 | lr 1.6e-05 | best 0.869 @ epoch 72
+[18:21:58] [run 5/6 | 67% of runs done] B3_s0 epoch  82 (max 100) (16.8s) | train loss 0.316 acc 0.890 | holdout loss 0.398 acc 0.868 | lr 1.0e-05 | best 0.869 @ epoch 72
+[18:22:15] [run 5/6 | 67% of runs done] B3_s0 epoch  83 (max 100) (16.8s) | train loss 0.316 acc 0.889 | holdout loss 0.395 acc 0.867 | lr 1.0e-05 | best 0.869 @ epoch 72
+[18:22:32] [run 5/6 | 67% of runs done] B3_s0 epoch  84 (max 100) (16.8s) | train loss 0.316 acc 0.887 | holdout loss 0.394 acc 0.867 | lr 1.0e-05 | best 0.869 @ epoch 72
+[18:22:48] [run 5/6 | 67% of runs done] B3_s0 epoch  85 (max 100) (16.8s) | train loss 0.320 acc 0.886 | holdout loss 0.396 acc 0.868 | lr 1.0e-05 | best 0.869 @ epoch 72
+[18:23:05] [run 5/6 | 67% of runs done] B3_s0 epoch  86 (max 100) (16.8s) | train loss 0.318 acc 0.889 | holdout loss 0.397 acc 0.867 | lr 1.0e-05 | best 0.869 @ epoch 72
+[18:23:22] [run 5/6 | 67% of runs done] B3_s0 epoch  87 (max 100) (16.8s) | train loss 0.313 acc 0.889 | holdout loss 0.395 acc 0.868 | lr 1.0e-05 | best 0.869 @ epoch 72
+[18:23:22]   B3 seed 0: 87 epochs in 1468s (best epoch 72, holdout acc 0.8695)
+[18:23:24]   B3_s0: holdout macro-F1 0.8682 | validation macro-F1 0.8782, accuracy 0.8791 | ECE 0.024 -> 0.008 (T=1.26)
+[18:23:25] [83% of runs done] finished B3_s0
+[18:23:25] B4 seed 0: B3 with base width 64; 1,148,874 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[18:24:02] [run 6/6 | 83% of runs done] B4_s0 epoch   1 (max 100) (37.0s) | train loss 1.437 acc 0.480 | holdout loss 1.311 acc 0.529 | lr 1.0e-03 | best 0.529 @ epoch 1
+[18:24:34] [run 6/6 | 83% of runs done] B4_s0 epoch   2 (max 100) (32.4s) | train loss 1.079 acc 0.616 | holdout loss 1.693 acc 0.470 | lr 1.0e-03 | best 0.529 @ epoch 1
+[18:25:07] [run 6/6 | 83% of runs done] B4_s0 epoch   3 (max 100) (32.2s) | train loss 0.922 acc 0.673 | holdout loss 0.870 acc 0.692 | lr 1.0e-03 | best 0.692 @ epoch 3
+[18:25:39] [run 6/6 | 83% of runs done] B4_s0 epoch   4 (max 100) (32.1s) | train loss 0.823 acc 0.709 | holdout loss 1.136 acc 0.633 | lr 1.0e-03 | best 0.692 @ epoch 3
+[18:26:11] [run 6/6 | 83% of runs done] B4_s0 epoch   5 (max 100) (32.1s) | train loss 0.742 acc 0.741 | holdout loss 0.820 acc 0.718 | lr 1.0e-03 | best 0.718 @ epoch 5
+[18:26:43] [run 6/6 | 83% of runs done] B4_s0 epoch   6 (max 100) (32.1s) | train loss 0.688 acc 0.759 | holdout loss 0.712 acc 0.755 | lr 1.0e-03 | best 0.755 @ epoch 6
+[18:27:15] [run 6/6 | 83% of runs done] B4_s0 epoch   7 (max 100) (32.1s) | train loss 0.633 acc 0.779 | holdout loss 1.016 acc 0.688 | lr 1.0e-03 | best 0.755 @ epoch 6
+[18:27:47] [run 6/6 | 83% of runs done] B4_s0 epoch   8 (max 100) (32.1s) | train loss 0.600 acc 0.792 | holdout loss 0.662 acc 0.778 | lr 1.0e-03 | best 0.778 @ epoch 8
+[18:28:19] [run 6/6 | 83% of runs done] B4_s0 epoch   9 (max 100) (32.1s) | train loss 0.563 acc 0.803 | holdout loss 0.645 acc 0.785 | lr 1.0e-03 | best 0.785 @ epoch 9
+[18:28:51] [run 6/6 | 83% of runs done] B4_s0 epoch  10 (max 100) (32.1s) | train loss 0.541 acc 0.811 | holdout loss 0.593 acc 0.786 | lr 1.0e-03 | best 0.786 @ epoch 10
+[18:29:23] [run 6/6 | 83% of runs done] B4_s0 epoch  11 (max 100) (32.1s) | train loss 0.511 acc 0.824 | holdout loss 0.562 acc 0.804 | lr 1.0e-03 | best 0.804 @ epoch 11
+[18:29:55] [run 6/6 | 83% of runs done] B4_s0 epoch  12 (max 100) (32.1s) | train loss 0.487 acc 0.832 | holdout loss 0.576 acc 0.814 | lr 1.0e-03 | best 0.814 @ epoch 12
+[18:30:27] [run 6/6 | 83% of runs done] B4_s0 epoch  13 (max 100) (32.0s) | train loss 0.463 acc 0.840 | holdout loss 0.491 acc 0.836 | lr 1.0e-03 | best 0.836 @ epoch 13
+[18:30:59] [run 6/6 | 83% of runs done] B4_s0 epoch  14 (max 100) (32.0s) | train loss 0.451 acc 0.845 | holdout loss 0.543 acc 0.825 | lr 1.0e-03 | best 0.836 @ epoch 13
+[18:31:31] [run 6/6 | 83% of runs done] B4_s0 epoch  15 (max 100) (32.0s) | train loss 0.425 acc 0.852 | holdout loss 0.971 acc 0.711 | lr 1.0e-03 | best 0.836 @ epoch 13
+[18:32:03] [run 6/6 | 83% of runs done] B4_s0 epoch  16 (max 100) (32.0s) | train loss 0.417 acc 0.854 | holdout loss 0.550 acc 0.826 | lr 1.0e-03 | best 0.836 @ epoch 13
+[18:32:35] [run 6/6 | 83% of runs done] B4_s0 epoch  17 (max 100) (32.0s) | train loss 0.392 acc 0.865 | holdout loss 0.509 acc 0.828 | lr 1.0e-03 | best 0.836 @ epoch 13
+[18:33:07] [run 6/6 | 83% of runs done] B4_s0 epoch  18 (max 100) (32.0s) | train loss 0.383 acc 0.865 | holdout loss 0.529 acc 0.831 | lr 5.0e-04 | best 0.836 @ epoch 13
+[18:33:39] [run 6/6 | 83% of runs done] B4_s0 epoch  19 (max 100) (32.0s) | train loss 0.330 acc 0.885 | holdout loss 0.432 acc 0.853 | lr 5.0e-04 | best 0.853 @ epoch 19
+[18:34:12] [run 6/6 | 83% of runs done] B4_s0 epoch  20 (max 100) (32.0s) | train loss 0.315 acc 0.890 | holdout loss 0.428 acc 0.864 | lr 5.0e-04 | best 0.864 @ epoch 20
+[18:34:44] [run 6/6 | 83% of runs done] B4_s0 epoch  21 (max 100) (32.1s) | train loss 0.308 acc 0.892 | holdout loss 0.398 acc 0.864 | lr 5.0e-04 | best 0.864 @ epoch 20
+[18:35:16] [run 6/6 | 83% of runs done] B4_s0 epoch  22 (max 100) (32.1s) | train loss 0.295 acc 0.897 | holdout loss 0.432 acc 0.864 | lr 5.0e-04 | best 0.864 @ epoch 22
+[18:35:48] [run 6/6 | 83% of runs done] B4_s0 epoch  23 (max 100) (32.1s) | train loss 0.284 acc 0.900 | holdout loss 0.436 acc 0.858 | lr 5.0e-04 | best 0.864 @ epoch 22
+[18:36:20] [run 6/6 | 83% of runs done] B4_s0 epoch  24 (max 100) (32.0s) | train loss 0.288 acc 0.897 | holdout loss 0.410 acc 0.865 | lr 5.0e-04 | best 0.865 @ epoch 24
+[18:36:52] [run 6/6 | 83% of runs done] B4_s0 epoch  25 (max 100) (32.0s) | train loss 0.274 acc 0.904 | holdout loss 0.411 acc 0.867 | lr 5.0e-04 | best 0.867 @ epoch 25
+[18:37:24] [run 6/6 | 83% of runs done] B4_s0 epoch  26 (max 100) (32.0s) | train loss 0.266 acc 0.908 | holdout loss 0.396 acc 0.865 | lr 5.0e-04 | best 0.867 @ epoch 25
+[18:37:56] [run 6/6 | 83% of runs done] B4_s0 epoch  27 (max 100) (32.0s) | train loss 0.269 acc 0.906 | holdout loss 0.399 acc 0.871 | lr 5.0e-04 | best 0.871 @ epoch 27
+[18:38:28] [run 6/6 | 83% of runs done] B4_s0 epoch  28 (max 100) (32.0s) | train loss 0.258 acc 0.908 | holdout loss 0.392 acc 0.868 | lr 5.0e-04 | best 0.871 @ epoch 27
+[18:39:00] [run 6/6 | 83% of runs done] B4_s0 epoch  29 (max 100) (32.0s) | train loss 0.255 acc 0.910 | holdout loss 0.402 acc 0.873 | lr 5.0e-04 | best 0.873 @ epoch 29
+[18:39:32] [run 6/6 | 83% of runs done] B4_s0 epoch  30 (max 100) (32.0s) | train loss 0.249 acc 0.911 | holdout loss 0.409 acc 0.874 | lr 5.0e-04 | best 0.874 @ epoch 30
+[18:40:04] [run 6/6 | 83% of runs done] B4_s0 epoch  31 (max 100) (32.1s) | train loss 0.242 acc 0.914 | holdout loss 0.443 acc 0.865 | lr 5.0e-04 | best 0.874 @ epoch 30
+[18:40:36] [run 6/6 | 83% of runs done] B4_s0 epoch  32 (max 100) (32.0s) | train loss 0.233 acc 0.918 | holdout loss 0.397 acc 0.881 | lr 5.0e-04 | best 0.881 @ epoch 32
+[18:41:08] [run 6/6 | 83% of runs done] B4_s0 epoch  33 (max 100) (32.0s) | train loss 0.233 acc 0.917 | holdout loss 0.378 acc 0.880 | lr 5.0e-04 | best 0.881 @ epoch 32
+[18:41:40] [run 6/6 | 83% of runs done] B4_s0 epoch  34 (max 100) (32.0s) | train loss 0.227 acc 0.920 | holdout loss 0.369 acc 0.882 | lr 5.0e-04 | best 0.882 @ epoch 34
+[18:42:12] [run 6/6 | 83% of runs done] B4_s0 epoch  35 (max 100) (32.0s) | train loss 0.225 acc 0.921 | holdout loss 0.435 acc 0.868 | lr 5.0e-04 | best 0.882 @ epoch 34
+[18:42:44] [run 6/6 | 83% of runs done] B4_s0 epoch  36 (max 100) (32.0s) | train loss 0.218 acc 0.923 | holdout loss 0.370 acc 0.881 | lr 5.0e-04 | best 0.882 @ epoch 34
+[18:43:16] [run 6/6 | 83% of runs done] B4_s0 epoch  37 (max 100) (32.0s) | train loss 0.212 acc 0.925 | holdout loss 0.379 acc 0.882 | lr 5.0e-04 | best 0.882 @ epoch 34
+[18:43:48] [run 6/6 | 83% of runs done] B4_s0 epoch  38 (max 100) (32.0s) | train loss 0.211 acc 0.926 | holdout loss 0.445 acc 0.867 | lr 5.0e-04 | best 0.882 @ epoch 34
+[18:44:20] [run 6/6 | 83% of runs done] B4_s0 epoch  39 (max 100) (32.0s) | train loss 0.208 acc 0.927 | holdout loss 0.408 acc 0.879 | lr 2.5e-04 | best 0.882 @ epoch 34
+[18:44:52] [run 6/6 | 83% of runs done] B4_s0 epoch  40 (max 100) (32.0s) | train loss 0.179 acc 0.937 | holdout loss 0.346 acc 0.895 | lr 2.5e-04 | best 0.895 @ epoch 40
+[18:45:24] [run 6/6 | 83% of runs done] B4_s0 epoch  41 (max 100) (32.1s) | train loss 0.175 acc 0.940 | holdout loss 0.362 acc 0.893 | lr 2.5e-04 | best 0.895 @ epoch 40
+[18:45:56] [run 6/6 | 83% of runs done] B4_s0 epoch  42 (max 100) (32.0s) | train loss 0.168 acc 0.941 | holdout loss 0.344 acc 0.895 | lr 2.5e-04 | best 0.895 @ epoch 42
+[18:46:28] [run 6/6 | 83% of runs done] B4_s0 epoch  43 (max 100) (32.0s) | train loss 0.167 acc 0.941 | holdout loss 0.372 acc 0.888 | lr 2.5e-04 | best 0.895 @ epoch 42
+[18:47:00] [run 6/6 | 83% of runs done] B4_s0 epoch  44 (max 100) (32.0s) | train loss 0.165 acc 0.941 | holdout loss 0.356 acc 0.888 | lr 2.5e-04 | best 0.895 @ epoch 42
+[18:47:32] [run 6/6 | 83% of runs done] B4_s0 epoch  45 (max 100) (32.1s) | train loss 0.161 acc 0.943 | holdout loss 0.370 acc 0.891 | lr 2.5e-04 | best 0.895 @ epoch 42
+[18:48:04] [run 6/6 | 83% of runs done] B4_s0 epoch  46 (max 100) (32.0s) | train loss 0.156 acc 0.945 | holdout loss 0.398 acc 0.884 | lr 2.5e-04 | best 0.895 @ epoch 42
+[18:48:36] [run 6/6 | 83% of runs done] B4_s0 epoch  47 (max 100) (32.0s) | train loss 0.156 acc 0.944 | holdout loss 0.356 acc 0.894 | lr 1.3e-04 | best 0.895 @ epoch 42
+[18:49:08] [run 6/6 | 83% of runs done] B4_s0 epoch  48 (max 100) (32.0s) | train loss 0.146 acc 0.950 | holdout loss 0.344 acc 0.899 | lr 1.3e-04 | best 0.899 @ epoch 48
+[18:49:40] [run 6/6 | 83% of runs done] B4_s0 epoch  49 (max 100) (32.0s) | train loss 0.142 acc 0.950 | holdout loss 0.361 acc 0.897 | lr 1.3e-04 | best 0.899 @ epoch 48
+[18:50:12] [run 6/6 | 83% of runs done] B4_s0 epoch  50 (max 100) (32.0s) | train loss 0.137 acc 0.952 | holdout loss 0.352 acc 0.898 | lr 1.3e-04 | best 0.899 @ epoch 48
+[18:50:44] [run 6/6 | 83% of runs done] B4_s0 epoch  51 (max 100) (32.1s) | train loss 0.140 acc 0.951 | holdout loss 0.361 acc 0.899 | lr 1.3e-04 | best 0.899 @ epoch 48
+[18:51:16] [run 6/6 | 83% of runs done] B4_s0 epoch  52 (max 100) (32.0s) | train loss 0.137 acc 0.952 | holdout loss 0.346 acc 0.902 | lr 1.3e-04 | best 0.902 @ epoch 52
+[18:51:48] [run 6/6 | 83% of runs done] B4_s0 epoch  53 (max 100) (32.0s) | train loss 0.136 acc 0.951 | holdout loss 0.367 acc 0.899 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:52:20] [run 6/6 | 83% of runs done] B4_s0 epoch  54 (max 100) (32.0s) | train loss 0.132 acc 0.954 | holdout loss 0.337 acc 0.901 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:52:52] [run 6/6 | 83% of runs done] B4_s0 epoch  55 (max 100) (32.0s) | train loss 0.128 acc 0.954 | holdout loss 0.344 acc 0.900 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:53:24] [run 6/6 | 83% of runs done] B4_s0 epoch  56 (max 100) (32.0s) | train loss 0.131 acc 0.954 | holdout loss 0.334 acc 0.901 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:53:56] [run 6/6 | 83% of runs done] B4_s0 epoch  57 (max 100) (32.0s) | train loss 0.126 acc 0.955 | holdout loss 0.342 acc 0.901 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:54:28] [run 6/6 | 83% of runs done] B4_s0 epoch  58 (max 100) (32.0s) | train loss 0.124 acc 0.957 | holdout loss 0.350 acc 0.901 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:55:00] [run 6/6 | 83% of runs done] B4_s0 epoch  59 (max 100) (32.0s) | train loss 0.122 acc 0.958 | holdout loss 0.335 acc 0.902 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:55:32] [run 6/6 | 83% of runs done] B4_s0 epoch  60 (max 100) (32.0s) | train loss 0.123 acc 0.957 | holdout loss 0.342 acc 0.900 | lr 6.3e-05 | best 0.902 @ epoch 52
+[18:56:04] [run 6/6 | 83% of runs done] B4_s0 epoch  61 (max 100) (32.0s) | train loss 0.121 acc 0.957 | holdout loss 0.340 acc 0.901 | lr 3.1e-05 | best 0.902 @ epoch 52
+[18:56:36] [run 6/6 | 83% of runs done] B4_s0 epoch  62 (max 100) (32.0s) | train loss 0.119 acc 0.958 | holdout loss 0.335 acc 0.900 | lr 3.1e-05 | best 0.902 @ epoch 52
+[18:57:08] [run 6/6 | 83% of runs done] B4_s0 epoch  63 (max 100) (32.0s) | train loss 0.119 acc 0.958 | holdout loss 0.341 acc 0.902 | lr 3.1e-05 | best 0.902 @ epoch 52
+[18:57:40] [run 6/6 | 83% of runs done] B4_s0 epoch  64 (max 100) (32.0s) | train loss 0.115 acc 0.959 | holdout loss 0.343 acc 0.901 | lr 3.1e-05 | best 0.902 @ epoch 52
+[18:58:12] [run 6/6 | 83% of runs done] B4_s0 epoch  65 (max 100) (32.0s) | train loss 0.115 acc 0.961 | holdout loss 0.346 acc 0.904 | lr 3.1e-05 | best 0.904 @ epoch 65
+[18:58:44] [run 6/6 | 83% of runs done] B4_s0 epoch  66 (max 100) (32.0s) | train loss 0.116 acc 0.959 | holdout loss 0.346 acc 0.900 | lr 1.6e-05 | best 0.904 @ epoch 65
+[18:59:16] [run 6/6 | 83% of runs done] B4_s0 epoch  67 (max 100) (32.0s) | train loss 0.118 acc 0.958 | holdout loss 0.338 acc 0.903 | lr 1.6e-05 | best 0.904 @ epoch 65
+[18:59:48] [run 6/6 | 83% of runs done] B4_s0 epoch  68 (max 100) (32.0s) | train loss 0.117 acc 0.959 | holdout loss 0.340 acc 0.903 | lr 1.6e-05 | best 0.904 @ epoch 65
+[19:00:20] [run 6/6 | 83% of runs done] B4_s0 epoch  69 (max 100) (32.0s) | train loss 0.113 acc 0.960 | holdout loss 0.341 acc 0.902 | lr 1.6e-05 | best 0.904 @ epoch 65
+[19:00:52] [run 6/6 | 83% of runs done] B4_s0 epoch  70 (max 100) (32.0s) | train loss 0.115 acc 0.961 | holdout loss 0.339 acc 0.902 | lr 1.6e-05 | best 0.904 @ epoch 65
+[19:01:24] [run 6/6 | 83% of runs done] B4_s0 epoch  71 (max 100) (32.0s) | train loss 0.114 acc 0.959 | holdout loss 0.343 acc 0.903 | lr 1.0e-05 | best 0.904 @ epoch 65
+[19:01:56] [run 6/6 | 83% of runs done] B4_s0 epoch  72 (max 100) (32.0s) | train loss 0.115 acc 0.960 | holdout loss 0.340 acc 0.903 | lr 1.0e-05 | best 0.904 @ epoch 65
+[19:02:28] [run 6/6 | 83% of runs done] B4_s0 epoch  73 (max 100) (32.0s) | train loss 0.116 acc 0.959 | holdout loss 0.341 acc 0.904 | lr 1.0e-05 | best 0.904 @ epoch 73
+[19:03:00] [run 6/6 | 83% of runs done] B4_s0 epoch  74 (max 100) (32.0s) | train loss 0.112 acc 0.961 | holdout loss 0.342 acc 0.901 | lr 1.0e-05 | best 0.904 @ epoch 73
+[19:03:33] [run 6/6 | 83% of runs done] B4_s0 epoch  75 (max 100) (32.2s) | train loss 0.116 acc 0.960 | holdout loss 0.342 acc 0.905 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:04:05] [run 6/6 | 83% of runs done] B4_s0 epoch  76 (max 100) (32.0s) | train loss 0.115 acc 0.960 | holdout loss 0.341 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:04:37] [run 6/6 | 83% of runs done] B4_s0 epoch  77 (max 100) (32.3s) | train loss 0.117 acc 0.959 | holdout loss 0.341 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:05:09] [run 6/6 | 83% of runs done] B4_s0 epoch  78 (max 100) (32.1s) | train loss 0.112 acc 0.960 | holdout loss 0.339 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:05:41] [run 6/6 | 83% of runs done] B4_s0 epoch  79 (max 100) (32.0s) | train loss 0.113 acc 0.961 | holdout loss 0.342 acc 0.901 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:06:13] [run 6/6 | 83% of runs done] B4_s0 epoch  80 (max 100) (32.1s) | train loss 0.112 acc 0.960 | holdout loss 0.342 acc 0.902 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:06:45] [run 6/6 | 83% of runs done] B4_s0 epoch  81 (max 100) (32.1s) | train loss 0.111 acc 0.961 | holdout loss 0.341 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:07:17] [run 6/6 | 83% of runs done] B4_s0 epoch  82 (max 100) (32.0s) | train loss 0.114 acc 0.960 | holdout loss 0.341 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:07:49] [run 6/6 | 83% of runs done] B4_s0 epoch  83 (max 100) (32.0s) | train loss 0.115 acc 0.960 | holdout loss 0.340 acc 0.904 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:08:21] [run 6/6 | 83% of runs done] B4_s0 epoch  84 (max 100) (32.0s) | train loss 0.111 acc 0.962 | holdout loss 0.339 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:08:53] [run 6/6 | 83% of runs done] B4_s0 epoch  85 (max 100) (32.0s) | train loss 0.112 acc 0.960 | holdout loss 0.343 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:09:25] [run 6/6 | 83% of runs done] B4_s0 epoch  86 (max 100) (32.0s) | train loss 0.113 acc 0.961 | holdout loss 0.346 acc 0.902 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:09:57] [run 6/6 | 83% of runs done] B4_s0 epoch  87 (max 100) (32.0s) | train loss 0.109 acc 0.961 | holdout loss 0.341 acc 0.903 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:10:29] [run 6/6 | 83% of runs done] B4_s0 epoch  88 (max 100) (32.0s) | train loss 0.115 acc 0.959 | holdout loss 0.343 acc 0.902 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:11:01] [run 6/6 | 83% of runs done] B4_s0 epoch  89 (max 100) (32.0s) | train loss 0.112 acc 0.961 | holdout loss 0.339 acc 0.904 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:11:33] [run 6/6 | 83% of runs done] B4_s0 epoch  90 (max 100) (32.0s) | train loss 0.108 acc 0.961 | holdout loss 0.339 acc 0.904 | lr 1.0e-05 | best 0.905 @ epoch 75
+[19:11:33]   B4 seed 0: 90 epochs in 2888s (best epoch 75, holdout acc 0.9045)
+[19:11:43]   B4_s0: holdout macro-F1 0.9039 | validation macro-F1 0.9056, accuracy 0.9061 | ECE 0.040 -> 0.007 (T=1.63)
+[19:11:43] [100% of runs done] finished B4_s0
+[19:11:44] Report: --select has not been run; detailing the provisional choice B4.
+[19:11:51] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
+[19:12:12] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[19:12:12] Report: --select has not been run; detailing the provisional choice B4.
+[19:12:21] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
+[19:30:55] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[19:30:55]   B4: holdout macro-F1 0.9039, 1,148,874 parameters
+[19:30:55]   B2: holdout macro-F1 0.8746, 288,746 parameters
+[19:30:55]   B3: holdout macro-F1 0.8682, 288,746 parameters
+[19:30:55]   B1: holdout macro-F1 0.7991, 288,746 parameters
+[19:30:55]   B0: holdout macro-F1 0.7856, 288,298 parameters
+[19:30:55] Selected B4 (best by holdout: B4; within 0.01: B4)
+[19:31:02] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[19:31:10] Data: fit 36,000 / early-stop 4,000 / validation 10,000 images
+[19:31:10] B4 seed 1: B3 with base width 64; 1,148,874 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[19:31:47] [run 1/2 | 0% of runs done] B4_s1 epoch   1 (max 100) (37.0s) | train loss 1.444 acc 0.477 | holdout loss 1.825 acc 0.427 | lr 1.0e-03 | best 0.427 @ epoch 1
+[19:32:19] [run 1/2 | 0% of runs done] B4_s1 epoch   2 (max 100) (31.9s) | train loss 1.062 acc 0.621 | holdout loss 1.055 acc 0.642 | lr 1.0e-03 | best 0.642 @ epoch 2
+[19:32:51] [run 1/2 | 0% of runs done] B4_s1 epoch   3 (max 100) (31.9s) | train loss 0.896 acc 0.684 | holdout loss 1.018 acc 0.663 | lr 1.0e-03 | best 0.663 @ epoch 3
+[19:33:23] [run 1/2 | 0% of runs done] B4_s1 epoch   4 (max 100) (31.9s) | train loss 0.796 acc 0.719 | holdout loss 0.870 acc 0.693 | lr 1.0e-03 | best 0.693 @ epoch 4
+[19:33:55] [run 1/2 | 0% of runs done] B4_s1 epoch   5 (max 100) (31.9s) | train loss 0.724 acc 0.748 | holdout loss 0.904 acc 0.697 | lr 1.0e-03 | best 0.697 @ epoch 5
+[19:34:27] [run 1/2 | 0% of runs done] B4_s1 epoch   6 (max 100) (31.9s) | train loss 0.668 acc 0.767 | holdout loss 0.734 acc 0.743 | lr 1.0e-03 | best 0.743 @ epoch 6
+[19:34:59] [run 1/2 | 0% of runs done] B4_s1 epoch   7 (max 100) (32.0s) | train loss 0.625 acc 0.784 | holdout loss 0.666 acc 0.779 | lr 1.0e-03 | best 0.779 @ epoch 7
+[19:35:31] [run 1/2 | 0% of runs done] B4_s1 epoch   8 (max 100) (32.0s) | train loss 0.583 acc 0.796 | holdout loss 0.674 acc 0.769 | lr 1.0e-03 | best 0.779 @ epoch 7
+[19:36:03] [run 1/2 | 0% of runs done] B4_s1 epoch   9 (max 100) (31.9s) | train loss 0.551 acc 0.811 | holdout loss 0.657 acc 0.777 | lr 1.0e-03 | best 0.779 @ epoch 7
+[19:36:35] [run 1/2 | 0% of runs done] B4_s1 epoch  10 (max 100) (31.9s) | train loss 0.521 acc 0.819 | holdout loss 0.660 acc 0.783 | lr 1.0e-03 | best 0.783 @ epoch 10
+[19:37:07] [run 1/2 | 0% of runs done] B4_s1 epoch  11 (max 100) (32.0s) | train loss 0.501 acc 0.825 | holdout loss 0.568 acc 0.812 | lr 1.0e-03 | best 0.812 @ epoch 11
+[19:37:39] [run 1/2 | 0% of runs done] B4_s1 epoch  12 (max 100) (31.9s) | train loss 0.476 acc 0.837 | holdout loss 0.582 acc 0.808 | lr 1.0e-03 | best 0.812 @ epoch 11
+[19:38:10] [run 1/2 | 0% of runs done] B4_s1 epoch  13 (max 100) (32.0s) | train loss 0.458 acc 0.840 | holdout loss 0.549 acc 0.821 | lr 1.0e-03 | best 0.821 @ epoch 13
+[19:38:42] [run 1/2 | 0% of runs done] B4_s1 epoch  14 (max 100) (32.0s) | train loss 0.439 acc 0.847 | holdout loss 0.713 acc 0.779 | lr 1.0e-03 | best 0.821 @ epoch 13
+[19:39:14] [run 1/2 | 0% of runs done] B4_s1 epoch  15 (max 100) (32.0s) | train loss 0.416 acc 0.857 | holdout loss 0.509 acc 0.831 | lr 1.0e-03 | best 0.831 @ epoch 15
+[19:39:46] [run 1/2 | 0% of runs done] B4_s1 epoch  16 (max 100) (31.9s) | train loss 0.408 acc 0.857 | holdout loss 0.786 acc 0.750 | lr 1.0e-03 | best 0.831 @ epoch 15
+[19:40:18] [run 1/2 | 0% of runs done] B4_s1 epoch  17 (max 100) (31.9s) | train loss 0.392 acc 0.864 | holdout loss 0.486 acc 0.843 | lr 1.0e-03 | best 0.843 @ epoch 17
+[19:40:50] [run 1/2 | 0% of runs done] B4_s1 epoch  18 (max 100) (32.0s) | train loss 0.375 acc 0.869 | holdout loss 0.613 acc 0.811 | lr 1.0e-03 | best 0.843 @ epoch 17
+[19:41:22] [run 1/2 | 0% of runs done] B4_s1 epoch  19 (max 100) (32.0s) | train loss 0.365 acc 0.871 | holdout loss 0.499 acc 0.831 | lr 1.0e-03 | best 0.843 @ epoch 17
+[19:41:54] [run 1/2 | 0% of runs done] B4_s1 epoch  20 (max 100) (31.9s) | train loss 0.354 acc 0.878 | holdout loss 0.536 acc 0.830 | lr 1.0e-03 | best 0.843 @ epoch 17
+[19:42:26] [run 1/2 | 0% of runs done] B4_s1 epoch  21 (max 100) (32.0s) | train loss 0.345 acc 0.879 | holdout loss 0.465 acc 0.842 | lr 1.0e-03 | best 0.843 @ epoch 17
+[19:42:58] [run 1/2 | 0% of runs done] B4_s1 epoch  22 (max 100) (31.9s) | train loss 0.333 acc 0.885 | holdout loss 0.517 acc 0.837 | lr 1.0e-03 | best 0.843 @ epoch 17
+[19:43:30] [run 1/2 | 0% of runs done] B4_s1 epoch  23 (max 100) (32.0s) | train loss 0.322 acc 0.886 | holdout loss 0.434 acc 0.853 | lr 1.0e-03 | best 0.853 @ epoch 23
+[19:44:02] [run 1/2 | 0% of runs done] B4_s1 epoch  24 (max 100) (32.0s) | train loss 0.314 acc 0.888 | holdout loss 0.406 acc 0.864 | lr 1.0e-03 | best 0.864 @ epoch 24
+[19:44:34] [run 1/2 | 0% of runs done] B4_s1 epoch  25 (max 100) (32.0s) | train loss 0.306 acc 0.893 | holdout loss 0.493 acc 0.838 | lr 1.0e-03 | best 0.864 @ epoch 24
+[19:45:06] [run 1/2 | 0% of runs done] B4_s1 epoch  26 (max 100) (32.0s) | train loss 0.295 acc 0.898 | holdout loss 0.487 acc 0.840 | lr 1.0e-03 | best 0.864 @ epoch 24
+[19:45:38] [run 1/2 | 0% of runs done] B4_s1 epoch  27 (max 100) (31.9s) | train loss 0.286 acc 0.898 | holdout loss 0.461 acc 0.861 | lr 1.0e-03 | best 0.864 @ epoch 24
+[19:46:10] [run 1/2 | 0% of runs done] B4_s1 epoch  28 (max 100) (31.9s) | train loss 0.280 acc 0.903 | holdout loss 0.446 acc 0.858 | lr 1.0e-03 | best 0.864 @ epoch 24
+[19:46:42] [run 1/2 | 0% of runs done] B4_s1 epoch  29 (max 100) (31.9s) | train loss 0.276 acc 0.904 | holdout loss 0.429 acc 0.861 | lr 5.0e-04 | best 0.864 @ epoch 24
+[19:47:14] [run 1/2 | 0% of runs done] B4_s1 epoch  30 (max 100) (31.9s) | train loss 0.226 acc 0.920 | holdout loss 0.348 acc 0.889 | lr 5.0e-04 | best 0.889 @ epoch 30
+[19:47:46] [run 1/2 | 0% of runs done] B4_s1 epoch  31 (max 100) (32.0s) | train loss 0.210 acc 0.927 | holdout loss 0.388 acc 0.882 | lr 5.0e-04 | best 0.889 @ epoch 30
+[19:48:18] [run 1/2 | 0% of runs done] B4_s1 epoch  32 (max 100) (32.0s) | train loss 0.213 acc 0.924 | holdout loss 0.371 acc 0.884 | lr 5.0e-04 | best 0.889 @ epoch 30
+[19:48:50] [run 1/2 | 0% of runs done] B4_s1 epoch  33 (max 100) (31.9s) | train loss 0.204 acc 0.929 | holdout loss 0.360 acc 0.883 | lr 5.0e-04 | best 0.889 @ epoch 30
+[19:49:22] [run 1/2 | 0% of runs done] B4_s1 epoch  34 (max 100) (31.9s) | train loss 0.197 acc 0.931 | holdout loss 0.374 acc 0.880 | lr 5.0e-04 | best 0.889 @ epoch 30
+[19:49:54] [run 1/2 | 0% of runs done] B4_s1 epoch  35 (max 100) (31.9s) | train loss 0.194 acc 0.932 | holdout loss 0.383 acc 0.880 | lr 2.5e-04 | best 0.889 @ epoch 30
+[19:50:26] [run 1/2 | 0% of runs done] B4_s1 epoch  36 (max 100) (31.9s) | train loss 0.177 acc 0.938 | holdout loss 0.304 acc 0.900 | lr 2.5e-04 | best 0.900 @ epoch 36
+[19:50:57] [run 1/2 | 0% of runs done] B4_s1 epoch  37 (max 100) (31.9s) | train loss 0.166 acc 0.943 | holdout loss 0.334 acc 0.898 | lr 2.5e-04 | best 0.900 @ epoch 36
+[19:51:29] [run 1/2 | 0% of runs done] B4_s1 epoch  38 (max 100) (31.9s) | train loss 0.167 acc 0.942 | holdout loss 0.339 acc 0.895 | lr 2.5e-04 | best 0.900 @ epoch 36
+[19:52:01] [run 1/2 | 0% of runs done] B4_s1 epoch  39 (max 100) (31.9s) | train loss 0.163 acc 0.943 | holdout loss 0.351 acc 0.892 | lr 2.5e-04 | best 0.900 @ epoch 36
+[19:52:33] [run 1/2 | 0% of runs done] B4_s1 epoch  40 (max 100) (31.9s) | train loss 0.157 acc 0.944 | holdout loss 0.345 acc 0.896 | lr 2.5e-04 | best 0.900 @ epoch 36
+[19:53:05] [run 1/2 | 0% of runs done] B4_s1 epoch  41 (max 100) (32.0s) | train loss 0.158 acc 0.945 | holdout loss 0.323 acc 0.897 | lr 1.3e-04 | best 0.900 @ epoch 36
+[19:53:37] [run 1/2 | 0% of runs done] B4_s1 epoch  42 (max 100) (31.9s) | train loss 0.149 acc 0.948 | holdout loss 0.332 acc 0.898 | lr 1.3e-04 | best 0.900 @ epoch 36
+[19:54:09] [run 1/2 | 0% of runs done] B4_s1 epoch  43 (max 100) (31.9s) | train loss 0.142 acc 0.950 | holdout loss 0.307 acc 0.903 | lr 1.3e-04 | best 0.903 @ epoch 43
+[19:54:41] [run 1/2 | 0% of runs done] B4_s1 epoch  44 (max 100) (31.9s) | train loss 0.138 acc 0.951 | holdout loss 0.314 acc 0.901 | lr 1.3e-04 | best 0.903 @ epoch 43
+[19:55:13] [run 1/2 | 0% of runs done] B4_s1 epoch  45 (max 100) (31.9s) | train loss 0.138 acc 0.952 | holdout loss 0.313 acc 0.903 | lr 1.3e-04 | best 0.903 @ epoch 43
+[19:55:45] [run 1/2 | 0% of runs done] B4_s1 epoch  46 (max 100) (31.9s) | train loss 0.139 acc 0.951 | holdout loss 0.300 acc 0.909 | lr 1.3e-04 | best 0.909 @ epoch 46
+[19:56:17] [run 1/2 | 0% of runs done] B4_s1 epoch  47 (max 100) (31.9s) | train loss 0.134 acc 0.952 | holdout loss 0.328 acc 0.900 | lr 1.3e-04 | best 0.909 @ epoch 46
+[19:56:49] [run 1/2 | 0% of runs done] B4_s1 epoch  48 (max 100) (31.9s) | train loss 0.134 acc 0.952 | holdout loss 0.340 acc 0.894 | lr 1.3e-04 | best 0.909 @ epoch 46
+[19:57:21] [run 1/2 | 0% of runs done] B4_s1 epoch  49 (max 100) (31.9s) | train loss 0.136 acc 0.952 | holdout loss 0.315 acc 0.901 | lr 1.3e-04 | best 0.909 @ epoch 46
+[19:57:53] [run 1/2 | 0% of runs done] B4_s1 epoch  50 (max 100) (31.9s) | train loss 0.133 acc 0.953 | holdout loss 0.350 acc 0.897 | lr 1.3e-04 | best 0.909 @ epoch 46
+[19:58:25] [run 1/2 | 0% of runs done] B4_s1 epoch  51 (max 100) (32.0s) | train loss 0.131 acc 0.954 | holdout loss 0.336 acc 0.898 | lr 6.3e-05 | best 0.909 @ epoch 46
+[19:58:57] [run 1/2 | 0% of runs done] B4_s1 epoch  52 (max 100) (31.9s) | train loss 0.125 acc 0.956 | holdout loss 0.316 acc 0.900 | lr 6.3e-05 | best 0.909 @ epoch 46
+[19:59:28] [run 1/2 | 0% of runs done] B4_s1 epoch  53 (max 100) (31.9s) | train loss 0.127 acc 0.955 | holdout loss 0.314 acc 0.901 | lr 6.3e-05 | best 0.909 @ epoch 46
+[20:00:00] [run 1/2 | 0% of runs done] B4_s1 epoch  54 (max 100) (31.9s) | train loss 0.126 acc 0.955 | holdout loss 0.322 acc 0.900 | lr 6.3e-05 | best 0.909 @ epoch 46
+[20:00:32] [run 1/2 | 0% of runs done] B4_s1 epoch  55 (max 100) (31.9s) | train loss 0.122 acc 0.956 | holdout loss 0.329 acc 0.900 | lr 6.3e-05 | best 0.909 @ epoch 46
+[20:01:04] [run 1/2 | 0% of runs done] B4_s1 epoch  56 (max 100) (32.0s) | train loss 0.124 acc 0.956 | holdout loss 0.311 acc 0.904 | lr 3.1e-05 | best 0.909 @ epoch 46
+[20:01:36] [run 1/2 | 0% of runs done] B4_s1 epoch  57 (max 100) (31.9s) | train loss 0.119 acc 0.957 | holdout loss 0.324 acc 0.900 | lr 3.1e-05 | best 0.909 @ epoch 46
+[20:02:08] [run 1/2 | 0% of runs done] B4_s1 epoch  58 (max 100) (31.9s) | train loss 0.117 acc 0.959 | holdout loss 0.320 acc 0.900 | lr 3.1e-05 | best 0.909 @ epoch 46
+[20:02:40] [run 1/2 | 0% of runs done] B4_s1 epoch  59 (max 100) (31.9s) | train loss 0.119 acc 0.958 | holdout loss 0.315 acc 0.904 | lr 3.1e-05 | best 0.909 @ epoch 46
+[20:03:12] [run 1/2 | 0% of runs done] B4_s1 epoch  60 (max 100) (31.9s) | train loss 0.118 acc 0.958 | holdout loss 0.316 acc 0.904 | lr 3.1e-05 | best 0.909 @ epoch 46
+[20:03:44] [run 1/2 | 0% of runs done] B4_s1 epoch  61 (max 100) (32.0s) | train loss 0.120 acc 0.958 | holdout loss 0.322 acc 0.901 | lr 1.6e-05 | best 0.909 @ epoch 46
+[20:03:44]   B4 seed 1: 61 epochs in 1954s (best epoch 46, holdout acc 0.9085)
+[20:03:54]   B4_s1: holdout macro-F1 0.9084 | validation macro-F1 0.9091, accuracy 0.9091 | ECE 0.034 -> 0.006 (T=1.44)
+[20:03:56] [50% of runs done] finished B4_s1
+[20:03:56] B4 seed 2: B3 with base width 64; 1,148,874 trainable parameters; fit 36,000 / early-stop 4,000 / validation 10,000 images
+[20:04:28] [run 2/2 | 50% of runs done] B4_s2 epoch   1 (max 100) (32.1s) | train loss 1.457 acc 0.472 | holdout loss 1.476 acc 0.471 | lr 1.0e-03 | best 0.471 @ epoch 1
+[20:05:00] [run 2/2 | 50% of runs done] B4_s2 epoch   2 (max 100) (32.3s) | train loss 1.083 acc 0.612 | holdout loss 1.053 acc 0.637 | lr 1.0e-03 | best 0.637 @ epoch 2
+[20:05:32] [run 2/2 | 50% of runs done] B4_s2 epoch   3 (max 100) (32.0s) | train loss 0.925 acc 0.671 | holdout loss 0.998 acc 0.643 | lr 1.0e-03 | best 0.643 @ epoch 3
+[20:06:04] [run 2/2 | 50% of runs done] B4_s2 epoch   4 (max 100) (32.0s) | train loss 0.816 acc 0.712 | holdout loss 0.951 acc 0.677 | lr 1.0e-03 | best 0.677 @ epoch 4
+[20:06:36] [run 2/2 | 50% of runs done] B4_s2 epoch   5 (max 100) (32.0s) | train loss 0.739 acc 0.742 | holdout loss 0.984 acc 0.672 | lr 1.0e-03 | best 0.677 @ epoch 4
+[20:07:08] [run 2/2 | 50% of runs done] B4_s2 epoch   6 (max 100) (32.0s) | train loss 0.671 acc 0.765 | holdout loss 1.000 acc 0.694 | lr 1.0e-03 | best 0.694 @ epoch 6
+[20:07:40] [run 2/2 | 50% of runs done] B4_s2 epoch   7 (max 100) (32.0s) | train loss 0.626 acc 0.780 | holdout loss 0.829 acc 0.737 | lr 1.0e-03 | best 0.737 @ epoch 7
+[20:08:12] [run 2/2 | 50% of runs done] B4_s2 epoch   8 (max 100) (32.0s) | train loss 0.591 acc 0.793 | holdout loss 0.778 acc 0.740 | lr 1.0e-03 | best 0.740 @ epoch 8
+[20:08:44] [run 2/2 | 50% of runs done] B4_s2 epoch   9 (max 100) (32.0s) | train loss 0.557 acc 0.807 | holdout loss 0.758 acc 0.762 | lr 1.0e-03 | best 0.762 @ epoch 9
+[20:09:16] [run 2/2 | 50% of runs done] B4_s2 epoch  10 (max 100) (32.0s) | train loss 0.533 acc 0.815 | holdout loss 0.560 acc 0.810 | lr 1.0e-03 | best 0.810 @ epoch 10
+[20:09:48] [run 2/2 | 50% of runs done] B4_s2 epoch  11 (max 100) (32.0s) | train loss 0.499 acc 0.828 | holdout loss 0.554 acc 0.810 | lr 1.0e-03 | best 0.810 @ epoch 11
+[20:10:20] [run 2/2 | 50% of runs done] B4_s2 epoch  12 (max 100) (32.0s) | train loss 0.480 acc 0.834 | holdout loss 0.576 acc 0.814 | lr 1.0e-03 | best 0.814 @ epoch 12
+[20:10:52] [run 2/2 | 50% of runs done] B4_s2 epoch  13 (max 100) (32.0s) | train loss 0.462 acc 0.839 | holdout loss 0.582 acc 0.801 | lr 1.0e-03 | best 0.814 @ epoch 12
+[20:11:24] [run 2/2 | 50% of runs done] B4_s2 epoch  14 (max 100) (31.9s) | train loss 0.437 acc 0.846 | holdout loss 0.498 acc 0.831 | lr 1.0e-03 | best 0.831 @ epoch 14
+[20:11:56] [run 2/2 | 50% of runs done] B4_s2 epoch  15 (max 100) (31.9s) | train loss 0.422 acc 0.855 | holdout loss 0.520 acc 0.834 | lr 1.0e-03 | best 0.834 @ epoch 15
+[20:12:28] [run 2/2 | 50% of runs done] B4_s2 epoch  16 (max 100) (32.0s) | train loss 0.410 acc 0.857 | holdout loss 0.550 acc 0.816 | lr 1.0e-03 | best 0.834 @ epoch 15
+[20:13:00] [run 2/2 | 50% of runs done] B4_s2 epoch  17 (max 100) (31.9s) | train loss 0.392 acc 0.866 | holdout loss 0.556 acc 0.830 | lr 1.0e-03 | best 0.834 @ epoch 15
+[20:13:32] [run 2/2 | 50% of runs done] B4_s2 epoch  18 (max 100) (31.9s) | train loss 0.375 acc 0.870 | holdout loss 0.504 acc 0.830 | lr 1.0e-03 | best 0.834 @ epoch 15
+[20:14:04] [run 2/2 | 50% of runs done] B4_s2 epoch  19 (max 100) (31.9s) | train loss 0.369 acc 0.870 | holdout loss 0.442 acc 0.849 | lr 1.0e-03 | best 0.849 @ epoch 19
+[20:14:36] [run 2/2 | 50% of runs done] B4_s2 epoch  20 (max 100) (32.0s) | train loss 0.352 acc 0.876 | holdout loss 0.458 acc 0.850 | lr 1.0e-03 | best 0.850 @ epoch 20
+[20:15:08] [run 2/2 | 50% of runs done] B4_s2 epoch  21 (max 100) (32.0s) | train loss 0.342 acc 0.880 | holdout loss 0.440 acc 0.849 | lr 1.0e-03 | best 0.850 @ epoch 20
+[20:15:39] [run 2/2 | 50% of runs done] B4_s2 epoch  22 (max 100) (32.0s) | train loss 0.335 acc 0.884 | holdout loss 0.567 acc 0.829 | lr 1.0e-03 | best 0.850 @ epoch 20
+[20:16:11] [run 2/2 | 50% of runs done] B4_s2 epoch  23 (max 100) (31.9s) | train loss 0.320 acc 0.888 | holdout loss 0.416 acc 0.864 | lr 1.0e-03 | best 0.864 @ epoch 23
+[20:16:43] [run 2/2 | 50% of runs done] B4_s2 epoch  24 (max 100) (31.9s) | train loss 0.305 acc 0.893 | holdout loss 0.455 acc 0.858 | lr 1.0e-03 | best 0.864 @ epoch 23
+[20:17:15] [run 2/2 | 50% of runs done] B4_s2 epoch  25 (max 100) (32.0s) | train loss 0.303 acc 0.894 | holdout loss 0.503 acc 0.842 | lr 1.0e-03 | best 0.864 @ epoch 23
+[20:17:47] [run 2/2 | 50% of runs done] B4_s2 epoch  26 (max 100) (31.9s) | train loss 0.293 acc 0.896 | holdout loss 0.454 acc 0.851 | lr 1.0e-03 | best 0.864 @ epoch 23
+[20:18:19] [run 2/2 | 50% of runs done] B4_s2 epoch  27 (max 100) (31.9s) | train loss 0.285 acc 0.900 | holdout loss 0.437 acc 0.859 | lr 1.0e-03 | best 0.864 @ epoch 23
+[20:18:51] [run 2/2 | 50% of runs done] B4_s2 epoch  28 (max 100) (32.0s) | train loss 0.273 acc 0.904 | holdout loss 0.399 acc 0.871 | lr 1.0e-03 | best 0.871 @ epoch 28
+[20:19:23] [run 2/2 | 50% of runs done] B4_s2 epoch  29 (max 100) (31.9s) | train loss 0.267 acc 0.908 | holdout loss 0.411 acc 0.868 | lr 1.0e-03 | best 0.871 @ epoch 28
+[20:19:55] [run 2/2 | 50% of runs done] B4_s2 epoch  30 (max 100) (31.9s) | train loss 0.264 acc 0.907 | holdout loss 0.476 acc 0.854 | lr 1.0e-03 | best 0.871 @ epoch 28
+[20:20:27] [run 2/2 | 50% of runs done] B4_s2 epoch  31 (max 100) (32.0s) | train loss 0.263 acc 0.907 | holdout loss 0.430 acc 0.868 | lr 1.0e-03 | best 0.871 @ epoch 28
+[20:20:59] [run 2/2 | 50% of runs done] B4_s2 epoch  32 (max 100) (31.9s) | train loss 0.249 acc 0.914 | holdout loss 0.422 acc 0.866 | lr 1.0e-03 | best 0.871 @ epoch 28
+[20:21:31] [run 2/2 | 50% of runs done] B4_s2 epoch  33 (max 100) (32.0s) | train loss 0.252 acc 0.909 | holdout loss 0.375 acc 0.873 | lr 1.0e-03 | best 0.873 @ epoch 33
+[20:22:03] [run 2/2 | 50% of runs done] B4_s2 epoch  34 (max 100) (32.0s) | train loss 0.230 acc 0.919 | holdout loss 0.442 acc 0.864 | lr 1.0e-03 | best 0.873 @ epoch 33
+[20:22:35] [run 2/2 | 50% of runs done] B4_s2 epoch  35 (max 100) (31.9s) | train loss 0.229 acc 0.919 | holdout loss 0.564 acc 0.846 | lr 1.0e-03 | best 0.873 @ epoch 33
+[20:23:07] [run 2/2 | 50% of runs done] B4_s2 epoch  36 (max 100) (32.0s) | train loss 0.231 acc 0.919 | holdout loss 0.367 acc 0.882 | lr 1.0e-03 | best 0.882 @ epoch 36
+[20:23:39] [run 2/2 | 50% of runs done] B4_s2 epoch  37 (max 100) (31.9s) | train loss 0.225 acc 0.921 | holdout loss 0.380 acc 0.878 | lr 1.0e-03 | best 0.882 @ epoch 36
+[20:24:11] [run 2/2 | 50% of runs done] B4_s2 epoch  38 (max 100) (31.9s) | train loss 0.219 acc 0.921 | holdout loss 0.449 acc 0.871 | lr 1.0e-03 | best 0.882 @ epoch 36
+[20:24:43] [run 2/2 | 50% of runs done] B4_s2 epoch  39 (max 100) (32.0s) | train loss 0.213 acc 0.925 | holdout loss 0.415 acc 0.869 | lr 1.0e-03 | best 0.882 @ epoch 36
+[20:25:15] [run 2/2 | 50% of runs done] B4_s2 epoch  40 (max 100) (31.9s) | train loss 0.210 acc 0.925 | holdout loss 0.445 acc 0.865 | lr 1.0e-03 | best 0.882 @ epoch 36
+[20:25:47] [run 2/2 | 50% of runs done] B4_s2 epoch  41 (max 100) (32.0s) | train loss 0.206 acc 0.927 | holdout loss 0.508 acc 0.855 | lr 5.0e-04 | best 0.882 @ epoch 36
+[20:26:19] [run 2/2 | 50% of runs done] B4_s2 epoch  42 (max 100) (31.9s) | train loss 0.168 acc 0.942 | holdout loss 0.336 acc 0.894 | lr 5.0e-04 | best 0.894 @ epoch 42
+[20:26:51] [run 2/2 | 50% of runs done] B4_s2 epoch  43 (max 100) (32.0s) | train loss 0.158 acc 0.945 | holdout loss 0.337 acc 0.894 | lr 5.0e-04 | best 0.894 @ epoch 43
+[20:27:23] [run 2/2 | 50% of runs done] B4_s2 epoch  44 (max 100) (31.9s) | train loss 0.151 acc 0.946 | holdout loss 0.337 acc 0.895 | lr 5.0e-04 | best 0.895 @ epoch 44
+[20:27:54] [run 2/2 | 50% of runs done] B4_s2 epoch  45 (max 100) (32.0s) | train loss 0.150 acc 0.947 | holdout loss 0.393 acc 0.887 | lr 5.0e-04 | best 0.895 @ epoch 44
+[20:28:26] [run 2/2 | 50% of runs done] B4_s2 epoch  46 (max 100) (32.0s) | train loss 0.149 acc 0.946 | holdout loss 0.344 acc 0.894 | lr 5.0e-04 | best 0.895 @ epoch 44
+[20:28:58] [run 2/2 | 50% of runs done] B4_s2 epoch  47 (max 100) (31.9s) | train loss 0.141 acc 0.951 | holdout loss 0.360 acc 0.894 | lr 2.5e-04 | best 0.895 @ epoch 44
+[20:29:30] [run 2/2 | 50% of runs done] B4_s2 epoch  48 (max 100) (32.0s) | train loss 0.128 acc 0.955 | holdout loss 0.344 acc 0.896 | lr 2.5e-04 | best 0.896 @ epoch 48
+[20:30:02] [run 2/2 | 50% of runs done] B4_s2 epoch  49 (max 100) (32.0s) | train loss 0.117 acc 0.958 | holdout loss 0.334 acc 0.900 | lr 2.5e-04 | best 0.900 @ epoch 49
+[20:30:34] [run 2/2 | 50% of runs done] B4_s2 epoch  50 (max 100) (32.0s) | train loss 0.118 acc 0.958 | holdout loss 0.346 acc 0.898 | lr 2.5e-04 | best 0.900 @ epoch 49
+[20:31:06] [run 2/2 | 50% of runs done] B4_s2 epoch  51 (max 100) (32.1s) | train loss 0.120 acc 0.957 | holdout loss 0.332 acc 0.903 | lr 2.5e-04 | best 0.903 @ epoch 51
+[20:31:38] [run 2/2 | 50% of runs done] B4_s2 epoch  52 (max 100) (32.0s) | train loss 0.111 acc 0.962 | holdout loss 0.344 acc 0.897 | lr 2.5e-04 | best 0.903 @ epoch 51
+[20:32:10] [run 2/2 | 50% of runs done] B4_s2 epoch  53 (max 100) (32.0s) | train loss 0.112 acc 0.962 | holdout loss 0.338 acc 0.903 | lr 2.5e-04 | best 0.903 @ epoch 51
+[20:32:42] [run 2/2 | 50% of runs done] B4_s2 epoch  54 (max 100) (32.0s) | train loss 0.110 acc 0.961 | holdout loss 0.332 acc 0.901 | lr 2.5e-04 | best 0.903 @ epoch 51
+[20:33:14] [run 2/2 | 50% of runs done] B4_s2 epoch  55 (max 100) (32.0s) | train loss 0.109 acc 0.961 | holdout loss 0.347 acc 0.899 | lr 2.5e-04 | best 0.903 @ epoch 51
+[20:33:46] [run 2/2 | 50% of runs done] B4_s2 epoch  56 (max 100) (32.0s) | train loss 0.106 acc 0.962 | holdout loss 0.348 acc 0.900 | lr 1.3e-04 | best 0.903 @ epoch 51
+[20:34:18] [run 2/2 | 50% of runs done] B4_s2 epoch  57 (max 100) (32.0s) | train loss 0.101 acc 0.964 | holdout loss 0.328 acc 0.904 | lr 1.3e-04 | best 0.904 @ epoch 57
+[20:34:50] [run 2/2 | 50% of runs done] B4_s2 epoch  58 (max 100) (32.0s) | train loss 0.099 acc 0.966 | holdout loss 0.337 acc 0.905 | lr 1.3e-04 | best 0.905 @ epoch 58
+[20:35:22] [run 2/2 | 50% of runs done] B4_s2 epoch  59 (max 100) (32.0s) | train loss 0.097 acc 0.965 | holdout loss 0.345 acc 0.900 | lr 1.3e-04 | best 0.905 @ epoch 58
+[20:35:54] [run 2/2 | 50% of runs done] B4_s2 epoch  60 (max 100) (32.0s) | train loss 0.096 acc 0.966 | holdout loss 0.358 acc 0.899 | lr 1.3e-04 | best 0.905 @ epoch 58
+[20:36:26] [run 2/2 | 50% of runs done] B4_s2 epoch  61 (max 100) (32.0s) | train loss 0.094 acc 0.966 | holdout loss 0.340 acc 0.902 | lr 1.3e-04 | best 0.905 @ epoch 58
+[20:36:58] [run 2/2 | 50% of runs done] B4_s2 epoch  62 (max 100) (32.0s) | train loss 0.096 acc 0.968 | holdout loss 0.347 acc 0.900 | lr 6.3e-05 | best 0.905 @ epoch 58
+[20:37:30] [run 2/2 | 50% of runs done] B4_s2 epoch  63 (max 100) (32.0s) | train loss 0.091 acc 0.968 | holdout loss 0.336 acc 0.904 | lr 6.3e-05 | best 0.905 @ epoch 58
+[20:38:02] [run 2/2 | 50% of runs done] B4_s2 epoch  64 (max 100) (32.0s) | train loss 0.086 acc 0.971 | holdout loss 0.329 acc 0.906 | lr 6.3e-05 | best 0.906 @ epoch 64
+[20:38:34] [run 2/2 | 50% of runs done] B4_s2 epoch  65 (max 100) (32.0s) | train loss 0.092 acc 0.967 | holdout loss 0.330 acc 0.907 | lr 6.3e-05 | best 0.907 @ epoch 65
+[20:39:06] [run 2/2 | 50% of runs done] B4_s2 epoch  66 (max 100) (31.9s) | train loss 0.087 acc 0.971 | holdout loss 0.329 acc 0.905 | lr 6.3e-05 | best 0.907 @ epoch 65
+[20:39:38] [run 2/2 | 50% of runs done] B4_s2 epoch  67 (max 100) (32.0s) | train loss 0.087 acc 0.970 | holdout loss 0.332 acc 0.905 | lr 3.1e-05 | best 0.907 @ epoch 65
+[20:40:10] [run 2/2 | 50% of runs done] B4_s2 epoch  68 (max 100) (31.9s) | train loss 0.086 acc 0.970 | holdout loss 0.337 acc 0.903 | lr 3.1e-05 | best 0.907 @ epoch 65
+[20:40:42] [run 2/2 | 50% of runs done] B4_s2 epoch  69 (max 100) (32.0s) | train loss 0.087 acc 0.971 | holdout loss 0.332 acc 0.904 | lr 3.1e-05 | best 0.907 @ epoch 65
+[20:41:14] [run 2/2 | 50% of runs done] B4_s2 epoch  70 (max 100) (32.0s) | train loss 0.086 acc 0.970 | holdout loss 0.328 acc 0.906 | lr 3.1e-05 | best 0.907 @ epoch 65
+[20:41:46] [run 2/2 | 50% of runs done] B4_s2 epoch  71 (max 100) (32.0s) | train loss 0.087 acc 0.970 | holdout loss 0.337 acc 0.902 | lr 3.1e-05 | best 0.907 @ epoch 65
+[20:42:18] [run 2/2 | 50% of runs done] B4_s2 epoch  72 (max 100) (31.9s) | train loss 0.086 acc 0.970 | holdout loss 0.334 acc 0.904 | lr 1.6e-05 | best 0.907 @ epoch 65
+[20:42:50] [run 2/2 | 50% of runs done] B4_s2 epoch  73 (max 100) (32.0s) | train loss 0.081 acc 0.972 | holdout loss 0.333 acc 0.904 | lr 1.6e-05 | best 0.907 @ epoch 65
+[20:43:22] [run 2/2 | 50% of runs done] B4_s2 epoch  74 (max 100) (31.9s) | train loss 0.085 acc 0.970 | holdout loss 0.334 acc 0.904 | lr 1.6e-05 | best 0.907 @ epoch 65
+[20:43:54] [run 2/2 | 50% of runs done] B4_s2 epoch  75 (max 100) (32.0s) | train loss 0.083 acc 0.971 | holdout loss 0.339 acc 0.904 | lr 1.6e-05 | best 0.907 @ epoch 65
+[20:44:26] [run 2/2 | 50% of runs done] B4_s2 epoch  76 (max 100) (32.0s) | train loss 0.082 acc 0.971 | holdout loss 0.333 acc 0.904 | lr 1.6e-05 | best 0.907 @ epoch 65
+[20:44:57] [run 2/2 | 50% of runs done] B4_s2 epoch  77 (max 100) (32.0s) | train loss 0.082 acc 0.972 | holdout loss 0.331 acc 0.906 | lr 1.0e-05 | best 0.907 @ epoch 65
+[20:45:29] [run 2/2 | 50% of runs done] B4_s2 epoch  78 (max 100) (31.9s) | train loss 0.084 acc 0.970 | holdout loss 0.334 acc 0.904 | lr 1.0e-05 | best 0.907 @ epoch 65
+[20:46:01] [run 2/2 | 50% of runs done] B4_s2 epoch  79 (max 100) (31.9s) | train loss 0.083 acc 0.971 | holdout loss 0.335 acc 0.904 | lr 1.0e-05 | best 0.907 @ epoch 65
+[20:46:33] [run 2/2 | 50% of runs done] B4_s2 epoch  80 (max 100) (32.0s) | train loss 0.081 acc 0.973 | holdout loss 0.334 acc 0.905 | lr 1.0e-05 | best 0.907 @ epoch 65
+[20:46:33]   B4 seed 2: 80 epochs in 2558s (best epoch 65, holdout acc 0.9068)
+[20:46:39]   B4_s2: holdout macro-F1 0.9065 | validation macro-F1 0.9137, accuracy 0.9138 | ECE 0.039 -> 0.006 (T=1.73)
+[20:46:39] [100% of runs done] finished B4_s2
+[20:46:47] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
+[20:46:55] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[20:47:03] FINAL TEST: refitting B4 (seed 0) on fit 45,000 / early-stop 5,000 / test 10,000 images
+[20:47:03] B4 seed 0: B3 with base width 64; 1,148,874 trainable parameters; fit 45,000 / early-stop 5,000 / test 10,000 images
+[20:47:50] B4 s0 epoch   1 (max 100) (46.3s) | train loss 1.384 acc 0.499 | holdout loss 1.482 acc 0.513 | lr 1.0e-03 | best 0.513 @ epoch 1
+[20:48:30] B4 s0 epoch   2 (max 100) (40.1s) | train loss 1.026 acc 0.638 | holdout loss 0.947 acc 0.684 | lr 1.0e-03 | best 0.684 @ epoch 2
+[20:49:10] B4 s0 epoch   3 (max 100) (40.1s) | train loss 0.868 acc 0.690 | holdout loss 0.933 acc 0.684 | lr 1.0e-03 | best 0.684 @ epoch 3
+[20:49:50] B4 s0 epoch   4 (max 100) (40.1s) | train loss 0.763 acc 0.732 | holdout loss 0.850 acc 0.710 | lr 1.0e-03 | best 0.710 @ epoch 4
+[20:50:30] B4 s0 epoch   5 (max 100) (40.1s) | train loss 0.684 acc 0.760 | holdout loss 0.655 acc 0.771 | lr 1.0e-03 | best 0.771 @ epoch 5
+[20:51:10] B4 s0 epoch   6 (max 100) (40.1s) | train loss 0.621 acc 0.783 | holdout loss 1.126 acc 0.680 | lr 1.0e-03 | best 0.771 @ epoch 5
+[20:51:50] B4 s0 epoch   7 (max 100) (40.1s) | train loss 0.582 acc 0.797 | holdout loss 0.703 acc 0.766 | lr 1.0e-03 | best 0.771 @ epoch 5
+[20:52:30] B4 s0 epoch   8 (max 100) (40.1s) | train loss 0.545 acc 0.810 | holdout loss 0.661 acc 0.785 | lr 1.0e-03 | best 0.785 @ epoch 8
+[20:53:10] B4 s0 epoch   9 (max 100) (40.0s) | train loss 0.510 acc 0.822 | holdout loss 0.544 acc 0.815 | lr 1.0e-03 | best 0.815 @ epoch 9
+[20:53:50] B4 s0 epoch  10 (max 100) (40.0s) | train loss 0.486 acc 0.833 | holdout loss 0.562 acc 0.813 | lr 1.0e-03 | best 0.815 @ epoch 9
+[20:54:30] B4 s0 epoch  11 (max 100) (40.1s) | train loss 0.459 acc 0.841 | holdout loss 0.474 acc 0.839 | lr 1.0e-03 | best 0.839 @ epoch 11
+[20:55:10] B4 s0 epoch  12 (max 100) (40.1s) | train loss 0.439 acc 0.848 | holdout loss 0.492 acc 0.834 | lr 1.0e-03 | best 0.839 @ epoch 11
+[20:55:50] B4 s0 epoch  13 (max 100) (40.0s) | train loss 0.425 acc 0.852 | holdout loss 0.461 acc 0.841 | lr 1.0e-03 | best 0.841 @ epoch 13
+[20:56:30] B4 s0 epoch  14 (max 100) (40.0s) | train loss 0.409 acc 0.859 | holdout loss 0.422 acc 0.857 | lr 1.0e-03 | best 0.857 @ epoch 14
+[20:57:11] B4 s0 epoch  15 (max 100) (40.0s) | train loss 0.397 acc 0.863 | holdout loss 0.420 acc 0.861 | lr 1.0e-03 | best 0.861 @ epoch 15
+[20:57:51] B4 s0 epoch  16 (max 100) (40.0s) | train loss 0.370 acc 0.871 | holdout loss 0.406 acc 0.860 | lr 1.0e-03 | best 0.861 @ epoch 15
+[20:58:31] B4 s0 epoch  17 (max 100) (40.0s) | train loss 0.358 acc 0.874 | holdout loss 0.411 acc 0.864 | lr 1.0e-03 | best 0.864 @ epoch 17
+[20:59:11] B4 s0 epoch  18 (max 100) (40.0s) | train loss 0.354 acc 0.876 | holdout loss 0.466 acc 0.842 | lr 1.0e-03 | best 0.864 @ epoch 17
+[20:59:51] B4 s0 epoch  19 (max 100) (40.1s) | train loss 0.337 acc 0.882 | holdout loss 0.391 acc 0.869 | lr 1.0e-03 | best 0.869 @ epoch 19
+[21:00:31] B4 s0 epoch  20 (max 100) (40.0s) | train loss 0.326 acc 0.886 | holdout loss 0.418 acc 0.861 | lr 1.0e-03 | best 0.869 @ epoch 19
+[21:01:11] B4 s0 epoch  21 (max 100) (40.1s) | train loss 0.317 acc 0.889 | holdout loss 0.426 acc 0.856 | lr 1.0e-03 | best 0.869 @ epoch 19
+[21:01:51] B4 s0 epoch  22 (max 100) (40.0s) | train loss 0.305 acc 0.895 | holdout loss 0.399 acc 0.869 | lr 1.0e-03 | best 0.869 @ epoch 22
+[21:02:31] B4 s0 epoch  23 (max 100) (40.1s) | train loss 0.299 acc 0.895 | holdout loss 0.373 acc 0.876 | lr 1.0e-03 | best 0.876 @ epoch 23
+[21:03:11] B4 s0 epoch  24 (max 100) (40.0s) | train loss 0.292 acc 0.897 | holdout loss 0.316 acc 0.893 | lr 1.0e-03 | best 0.893 @ epoch 24
+[21:03:51] B4 s0 epoch  25 (max 100) (40.1s) | train loss 0.281 acc 0.902 | holdout loss 0.335 acc 0.890 | lr 1.0e-03 | best 0.893 @ epoch 24
+[21:04:31] B4 s0 epoch  26 (max 100) (40.2s) | train loss 0.270 acc 0.906 | holdout loss 0.449 acc 0.852 | lr 1.0e-03 | best 0.893 @ epoch 24
+[21:05:11] B4 s0 epoch  27 (max 100) (40.1s) | train loss 0.270 acc 0.905 | holdout loss 0.354 acc 0.884 | lr 1.0e-03 | best 0.893 @ epoch 24
+[21:05:51] B4 s0 epoch  28 (max 100) (40.0s) | train loss 0.262 acc 0.908 | holdout loss 0.381 acc 0.881 | lr 1.0e-03 | best 0.893 @ epoch 24
+[21:06:31] B4 s0 epoch  29 (max 100) (40.0s) | train loss 0.253 acc 0.911 | holdout loss 0.408 acc 0.875 | lr 5.0e-04 | best 0.893 @ epoch 24
+[21:07:11] B4 s0 epoch  30 (max 100) (40.0s) | train loss 0.213 acc 0.926 | holdout loss 0.294 acc 0.904 | lr 5.0e-04 | best 0.904 @ epoch 30
+[21:07:51] B4 s0 epoch  31 (max 100) (40.1s) | train loss 0.202 acc 0.929 | holdout loss 0.284 acc 0.906 | lr 5.0e-04 | best 0.906 @ epoch 31
+[21:08:32] B4 s0 epoch  32 (max 100) (40.0s) | train loss 0.199 acc 0.930 | holdout loss 0.325 acc 0.895 | lr 5.0e-04 | best 0.906 @ epoch 31
+[21:09:12] B4 s0 epoch  33 (max 100) (40.0s) | train loss 0.191 acc 0.933 | holdout loss 0.296 acc 0.904 | lr 5.0e-04 | best 0.906 @ epoch 31
+[21:09:52] B4 s0 epoch  34 (max 100) (40.1s) | train loss 0.189 acc 0.934 | holdout loss 0.300 acc 0.903 | lr 5.0e-04 | best 0.906 @ epoch 31
+[21:10:32] B4 s0 epoch  35 (max 100) (40.0s) | train loss 0.184 acc 0.934 | holdout loss 0.292 acc 0.904 | lr 5.0e-04 | best 0.906 @ epoch 31
+[21:11:12] B4 s0 epoch  36 (max 100) (40.0s) | train loss 0.177 acc 0.937 | holdout loss 0.301 acc 0.905 | lr 2.5e-04 | best 0.906 @ epoch 31
+[21:11:52] B4 s0 epoch  37 (max 100) (40.0s) | train loss 0.162 acc 0.942 | holdout loss 0.274 acc 0.911 | lr 2.5e-04 | best 0.911 @ epoch 37
+[21:12:32] B4 s0 epoch  38 (max 100) (40.0s) | train loss 0.155 acc 0.946 | holdout loss 0.275 acc 0.910 | lr 2.5e-04 | best 0.911 @ epoch 37
+[21:13:12] B4 s0 epoch  39 (max 100) (40.0s) | train loss 0.150 acc 0.948 | holdout loss 0.263 acc 0.917 | lr 2.5e-04 | best 0.917 @ epoch 39
+[21:13:52] B4 s0 epoch  40 (max 100) (40.0s) | train loss 0.147 acc 0.949 | holdout loss 0.271 acc 0.917 | lr 2.5e-04 | best 0.917 @ epoch 39
+[21:14:32] B4 s0 epoch  41 (max 100) (40.1s) | train loss 0.147 acc 0.948 | holdout loss 0.271 acc 0.914 | lr 2.5e-04 | best 0.917 @ epoch 39
+[21:15:12] B4 s0 epoch  42 (max 100) (40.0s) | train loss 0.146 acc 0.948 | holdout loss 0.288 acc 0.911 | lr 2.5e-04 | best 0.917 @ epoch 39
+[21:15:52] B4 s0 epoch  43 (max 100) (40.0s) | train loss 0.139 acc 0.950 | holdout loss 0.285 acc 0.910 | lr 2.5e-04 | best 0.917 @ epoch 39
+[21:16:32] B4 s0 epoch  44 (max 100) (40.0s) | train loss 0.142 acc 0.950 | holdout loss 0.276 acc 0.914 | lr 1.3e-04 | best 0.917 @ epoch 39
+[21:17:12] B4 s0 epoch  45 (max 100) (40.0s) | train loss 0.130 acc 0.955 | holdout loss 0.265 acc 0.918 | lr 1.3e-04 | best 0.918 @ epoch 45
+[21:17:52] B4 s0 epoch  46 (max 100) (40.0s) | train loss 0.127 acc 0.955 | holdout loss 0.283 acc 0.913 | lr 1.3e-04 | best 0.918 @ epoch 45
+[21:18:32] B4 s0 epoch  47 (max 100) (40.0s) | train loss 0.127 acc 0.955 | holdout loss 0.274 acc 0.916 | lr 1.3e-04 | best 0.918 @ epoch 45
+[21:19:12] B4 s0 epoch  48 (max 100) (40.1s) | train loss 0.127 acc 0.954 | holdout loss 0.271 acc 0.913 | lr 1.3e-04 | best 0.918 @ epoch 45
+[21:19:52] B4 s0 epoch  49 (max 100) (40.0s) | train loss 0.123 acc 0.956 | holdout loss 0.272 acc 0.913 | lr 6.3e-05 | best 0.918 @ epoch 45
+[21:20:32] B4 s0 epoch  50 (max 100) (40.1s) | train loss 0.120 acc 0.957 | holdout loss 0.266 acc 0.920 | lr 6.3e-05 | best 0.920 @ epoch 50
+[21:21:12] B4 s0 epoch  51 (max 100) (40.1s) | train loss 0.122 acc 0.957 | holdout loss 0.265 acc 0.917 | lr 6.3e-05 | best 0.920 @ epoch 50
+[21:21:52] B4 s0 epoch  52 (max 100) (40.0s) | train loss 0.116 acc 0.959 | holdout loss 0.266 acc 0.918 | lr 6.3e-05 | best 0.920 @ epoch 50
+[21:22:32] B4 s0 epoch  53 (max 100) (40.0s) | train loss 0.115 acc 0.959 | holdout loss 0.266 acc 0.918 | lr 6.3e-05 | best 0.920 @ epoch 50
+[21:23:12] B4 s0 epoch  54 (max 100) (40.1s) | train loss 0.117 acc 0.959 | holdout loss 0.275 acc 0.915 | lr 3.1e-05 | best 0.920 @ epoch 50
+[21:23:52] B4 s0 epoch  55 (max 100) (40.0s) | train loss 0.115 acc 0.960 | holdout loss 0.269 acc 0.918 | lr 3.1e-05 | best 0.920 @ epoch 50
+[21:24:32] B4 s0 epoch  56 (max 100) (40.1s) | train loss 0.112 acc 0.960 | holdout loss 0.271 acc 0.918 | lr 3.1e-05 | best 0.920 @ epoch 50
+[21:25:13] B4 s0 epoch  57 (max 100) (40.0s) | train loss 0.112 acc 0.960 | holdout loss 0.265 acc 0.920 | lr 3.1e-05 | best 0.920 @ epoch 57
+[21:25:53] B4 s0 epoch  58 (max 100) (40.0s) | train loss 0.111 acc 0.960 | holdout loss 0.266 acc 0.918 | lr 3.1e-05 | best 0.920 @ epoch 57
+[21:26:33] B4 s0 epoch  59 (max 100) (40.0s) | train loss 0.110 acc 0.962 | holdout loss 0.268 acc 0.919 | lr 1.6e-05 | best 0.920 @ epoch 57
+[21:27:13] B4 s0 epoch  60 (max 100) (40.0s) | train loss 0.112 acc 0.960 | holdout loss 0.267 acc 0.920 | lr 1.6e-05 | best 0.920 @ epoch 57
+[21:27:53] B4 s0 epoch  61 (max 100) (40.1s) | train loss 0.108 acc 0.963 | holdout loss 0.268 acc 0.920 | lr 1.6e-05 | best 0.920 @ epoch 61
+[21:28:33] B4 s0 epoch  62 (max 100) (40.1s) | train loss 0.108 acc 0.961 | holdout loss 0.266 acc 0.921 | lr 1.6e-05 | best 0.921 @ epoch 62
+[21:29:13] B4 s0 epoch  63 (max 100) (40.0s) | train loss 0.109 acc 0.962 | holdout loss 0.267 acc 0.919 | lr 1.6e-05 | best 0.921 @ epoch 62
+[21:29:53] B4 s0 epoch  64 (max 100) (40.0s) | train loss 0.108 acc 0.963 | holdout loss 0.267 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 62
+[21:30:33] B4 s0 epoch  65 (max 100) (40.0s) | train loss 0.109 acc 0.961 | holdout loss 0.266 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 62
+[21:31:13] B4 s0 epoch  66 (max 100) (40.1s) | train loss 0.108 acc 0.962 | holdout loss 0.268 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 62
+[21:31:53] B4 s0 epoch  67 (max 100) (40.0s) | train loss 0.109 acc 0.962 | holdout loss 0.268 acc 0.921 | lr 1.0e-05 | best 0.921 @ epoch 62
+[21:32:33] B4 s0 epoch  68 (max 100) (40.2s) | train loss 0.109 acc 0.961 | holdout loss 0.266 acc 0.921 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:33:13] B4 s0 epoch  69 (max 100) (40.0s) | train loss 0.108 acc 0.962 | holdout loss 0.267 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:33:53] B4 s0 epoch  70 (max 100) (40.1s) | train loss 0.110 acc 0.961 | holdout loss 0.268 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:34:33] B4 s0 epoch  71 (max 100) (40.1s) | train loss 0.109 acc 0.962 | holdout loss 0.267 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:35:13] B4 s0 epoch  72 (max 100) (40.1s) | train loss 0.107 acc 0.963 | holdout loss 0.268 acc 0.919 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:35:54] B4 s0 epoch  73 (max 100) (40.0s) | train loss 0.107 acc 0.963 | holdout loss 0.267 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:36:34] B4 s0 epoch  74 (max 100) (40.0s) | train loss 0.107 acc 0.963 | holdout loss 0.267 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:37:14] B4 s0 epoch  75 (max 100) (40.1s) | train loss 0.110 acc 0.961 | holdout loss 0.267 acc 0.919 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:37:54] B4 s0 epoch  76 (max 100) (40.0s) | train loss 0.106 acc 0.963 | holdout loss 0.267 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:38:34] B4 s0 epoch  77 (max 100) (40.1s) | train loss 0.108 acc 0.962 | holdout loss 0.268 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:39:14] B4 s0 epoch  78 (max 100) (40.0s) | train loss 0.108 acc 0.962 | holdout loss 0.268 acc 0.919 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:39:54] B4 s0 epoch  79 (max 100) (40.1s) | train loss 0.109 acc 0.961 | holdout loss 0.266 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:40:34] B4 s0 epoch  80 (max 100) (40.0s) | train loss 0.105 acc 0.964 | holdout loss 0.267 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:41:14] B4 s0 epoch  81 (max 100) (40.1s) | train loss 0.107 acc 0.963 | holdout loss 0.268 acc 0.920 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:41:54] B4 s0 epoch  82 (max 100) (40.0s) | train loss 0.110 acc 0.962 | holdout loss 0.268 acc 0.921 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:42:34] B4 s0 epoch  83 (max 100) (40.0s) | train loss 0.107 acc 0.963 | holdout loss 0.268 acc 0.919 | lr 1.0e-05 | best 0.921 @ epoch 68
+[21:42:34]   B4 seed 0: 83 epochs in 3331s (best epoch 68, holdout acc 0.9212)
+[21:42:44]   TEST accuracy=0.9137 macro-F1=0.9132
+[21:42:52] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[21:43:01] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn

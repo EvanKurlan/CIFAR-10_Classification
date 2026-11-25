@@ -1,0 +1,8 @@
+# CNN (Milestone 3, Plan B) dependencies, on top of requirements.txt.
+# torch must be the CUDA build. The cu126 wheel works with NVIDIA drivers that support CUDA 12.6+:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+#   pip install -r requirements-cnn.txt
+# Keras 3 runs on the PyTorch backend (src/cnn/cnn_common.py sets KERAS_BACKEND=torch).
+torch>=2.5
+keras>=3.8
+scipy>=1.11
