@@ -75,10 +75,10 @@ pip install -r requirements-cnn.txt
 ```
 
 ```powershell
-python .\src\cnn\check_gpu.py                                   # confirm the GPU is used; GPU vs CPU seconds per epoch
+python .\src\cnn\check_gpu.py                                   # confirm the GPU is used; GPU seconds per epoch
 python .\src\cnn\run_cnn.py --check-data                        # figure checking the image reshape and augmentation
 python .\src\cnn\run_cnn.py --quick                             # smoke test: 5k images, 3 epochs -> results\cnn\quick
-python .\src\cnn\run_cnn.py                                     # ablation ladder: A, B0-B4, seed 0
+python .\src\cnn\run_cnn.py                                     # ablation ladder: B0-B4, seed 0
 python .\src\cnn\run_cnn.py --select                            # pre-registered selection rule (early-stop holdout)
 python .\src\cnn\run_cnn.py --experiments selected --seeds 1 2  # repeat the chosen variant with seeds 1 and 2
 python .\src\cnn\run_cnn.py --final-test                        # ONE-TIME test evaluation of the chosen variant

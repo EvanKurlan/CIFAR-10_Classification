@@ -2,7 +2,7 @@
     python src/cnn/check_gpu.py                                  # Phase 0: GPU check + speed benchmark
     python src/cnn/run_cnn.py --check-data                       # save the reshape/augmentation check figure
     python src/cnn/run_cnn.py --quick                            # smoke test (5k images, 3 epochs) -> results/cnn/quick
-    python src/cnn/run_cnn.py                                    # ablation ladder A, B0-B4 with seed 0
+    python src/cnn/run_cnn.py                                    # ablation ladder B0-B4 with seed 0
     python src/cnn/run_cnn.py --select                           # apply the pre-registered selection rule
     python src/cnn/run_cnn.py --experiments selected --seeds 1 2 # repeat seeds for the chosen variant
     python src/cnn/run_cnn.py --report                           # rebuild tables and figures only

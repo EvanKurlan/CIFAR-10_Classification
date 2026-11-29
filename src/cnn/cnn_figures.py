@@ -17,7 +17,7 @@ from make_figures import _draw_cm  # noqa: E402
 
 DPI = 150
 M2_RESULTS = REPO_ROOT / "results"
-ABLATION_ORDER = ("A", "B0", "B1", "B2", "B3", "B4")
+ABLATION_ORDER = ("B0", "B1", "B2", "B3", "B4")
 
 
 # ------------------------------------------------------------------ helpers
@@ -94,10 +94,7 @@ def ablation_table(runs: dict[str, Any], mlp: dict[str, Any] | None) -> str:
 
 
 def comparison_tables(runs: dict[str, Any], mlp: dict[str, Any] | None, chosen: str) -> str:
-    entries: list[tuple[str, dict[str, Any] | None, list[float]]] = []
-    for name in ("A", chosen):
-        if f"{name}_s0" in runs and all(name != e[0] for e in entries):
-            entries.append((name, runs[f"{name}_s0"], _seed_stats(runs, name)[0]))
+    entries = [(chosen, runs[f"{chosen}_s0"], _seed_stats(runs, chosen)[0])]
     out = ["| Model | Trainable params | Val accuracy | Val macro-F1 (seed 0) | Val macro-F1 over seeds "
            "| Fit time (s) | Predict time (s) | ECE | Errors with p > 0.8 |",
            "|---|---|---|---|---|---|---|---|---|"]
@@ -146,7 +143,7 @@ def ablation_chart(runs: dict[str, Any], mlp: dict[str, Any] | None, fig_dir: Pa
     ax.set_xticks(x, [f"{n}\n{runs[f'{n}_s0']['trainable_parameters'] / 1e3:.0f}k params" for n in names])
     ax.set_ylabel("Macro-F1")
     ax.set_ylim(0, 1)
-    ax.set_title("Plan B ablation ladder (seed 0): each step adds one component")
+    ax.set_title("CNN ablation ladder (seed 0): each step adds one component")
     ax.legend(loc="upper left", fontsize=9)
     ax.grid(axis="y", alpha=0.3)
     _save(fig, fig_dir / "ablation_chart.png")
@@ -210,16 +207,14 @@ def per_class_f1_figure(runs: dict[str, Any], mlp: dict[str, Any] | None, chosen
     series = []
     if mlp:
         series.append(("MLP (Milestone 2)", mlp["per_class"]))
-    for name in dict.fromkeys(("A", chosen)):
-        if f"{name}_s0" in runs:
-            series.append((f"{name}: {runs[f'{name}_s0']['description']}", runs[f"{name}_s0"]["validation"]["per_class"]))
+    series.append((f"{chosen}: {runs[f'{chosen}_s0']['description']}", runs[f"{chosen}_s0"]["validation"]["per_class"]))
     x, width = np.arange(10), 0.8 / len(series)
     fig, ax = plt.subplots(figsize=(12, 6))
     for k, (label, per_class) in enumerate(series):
         ax.bar(x + (k - (len(series) - 1) / 2) * width, [per_class[c]["f1"] for c in CLASS_NAMES], width, label=label)
     ax.set_xticks(x, CLASS_NAMES, rotation=30, ha="right")
     ax.set(ylabel="F1 score (validation)", ylim=(0, 1), title="Per-class F1: MLP vs CNNs")
-    ax.legend()
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=len(series), frameon=False)
     ax.grid(axis="y", alpha=0.3)
     _save(fig, fig_dir / f"per_class_f1_{chosen}.png")
 
@@ -271,21 +266,6 @@ def first_layer_filters(run: dict[str, Any], models_dir: Path, fig_dir: Path) ->
     _save(fig, fig_dir / f"first_layer_filters_{run['experiment']}.png")
     del model
     keras.backend.clear_session()
-
-
-def reliability_figure(run: dict[str, Any], fig_dir: Path) -> None:
-    c = run["calibration"]
-    fig, ax = plt.subplots(figsize=(7, 6.5))
-    ax.plot([0, 1], [0, 1], color="grey", ls="--", lw=1, label="Perfect calibration")
-    for key, label in (("before", "Before"), ("after", f"After temperature scaling (T={c['temperature']:.2f})")):
-        bins = [b for b in c[key]["reliability"] if b["count"] > 0]
-        ax.plot([b["mean_confidence"] for b in bins], [b["accuracy"] for b in bins], marker="o",
-                label=f"{label}: ECE {c[key]['ece']:.3f}")
-    ax.set(xlabel="Mean predicted confidence (bin)", ylabel="Accuracy (bin)", xlim=(0, 1), ylim=(0, 1),
-           title=f"{run['experiment']}: reliability on validation ({c['ece_bins']} bins)")
-    ax.legend(loc="upper left")
-    ax.grid(alpha=0.3)
-    _save(fig, fig_dir / f"reliability_{run['experiment']}.png")
 
 
 def data_check_figure(data: Any, fig_dir: Path, n: int = 10) -> None:
@@ -345,7 +325,6 @@ def make_report(results_dir: Path, fig_dir: Path, archive: Path) -> None:
     per_class_f1_figure(runs, mlp, chosen, fig_dir)
     misclassified_figure(run, preds, archive, fig_dir)
     first_layer_filters(run, results_dir / "models", fig_dir)
-    reliability_figure(run, fig_dir)
     log(f"Report: tables in {results_dir}, figures in {fig_dir}")
 
 

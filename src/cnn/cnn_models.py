@@ -21,7 +21,7 @@ BN_EPSILON = 1e-3
 class ExperimentConfig:
     name: str
     description: str
-    builder: str                  # "compact" or "mini_vgg"
+    builder: str                  # "mini_vgg"
     width: int = 32
     batch_norm: bool = True
     augment: bool = True
@@ -32,8 +32,6 @@ class ExperimentConfig:
 
 
 EXPERIMENTS: dict[str, ExperimentConfig] = {
-    "A": ExperimentConfig("A", "Lecture compact CNN (slide 27)", "compact",
-                          width=32, batch_norm=False, augment=False, dropout=False),
     "B0": ExperimentConfig("B0", "Plain mini-VGG (no BN, no augmentation, no dropout)", "mini_vgg",
                            batch_norm=False, augment=False, dropout=False),
     "B1": ExperimentConfig("B1", "B0 + BatchNorm", "mini_vgg",
@@ -115,20 +113,6 @@ def _normalization(mean: np.ndarray, var: np.ndarray) -> layers.Layer:
                                 name="normalization")
 
 
-def build_compact_cnn(mean: np.ndarray, var: np.ndarray) -> keras.Model:
-    """Slide 27/28 model. Rescaling(1/255) is replaced by Normalization because the data is
-    already in [0, 1]; layer defaults (bias, Glorot init) are kept as on the slide."""
-    inputs = keras.Input(INPUT_SHAPE)
-    x = _normalization(mean, var)(inputs)
-    x = layers.Conv2D(32, 3, padding="same", activation="relu")(x)
-    x = layers.MaxPooling2D()(x)
-    x = layers.Conv2D(64, 3, padding="same", activation="relu")(x)
-    x = layers.MaxPooling2D()(x)
-    x = layers.GlobalAveragePooling2D()(x)
-    outputs = layers.Dense(N_CLASSES, activation="softmax")(x)
-    return keras.Model(inputs, outputs, name="compact_cnn")
-
-
 def build_mini_vgg(mean: np.ndarray, var: np.ndarray, width: int = 32, batch_norm: bool = True,
                    augment: bool = True, dropout: bool = True, seed: int = 0) -> keras.Model:
     """Three blocks of [Conv 3x3 -> (BN) -> ReLU] x2 -> MaxPool 2x2 -> (Dropout), then GAP -> softmax."""
@@ -154,8 +138,6 @@ def build_mini_vgg(mean: np.ndarray, var: np.ndarray, width: int = 32, batch_nor
 
 
 def build_model(config: ExperimentConfig, mean: np.ndarray, var: np.ndarray, seed: int) -> keras.Model:
-    if config.builder == "compact":
-        return build_compact_cnn(mean, var)
     if config.builder == "mini_vgg":
         return build_mini_vgg(mean, var, width=config.width, batch_norm=config.batch_norm,
                               augment=config.augment, dropout=config.dropout, seed=seed)

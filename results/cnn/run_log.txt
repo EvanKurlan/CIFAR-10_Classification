@@ -713,3 +713,11 @@
 [21:42:44]   TEST accuracy=0.9137 macro-F1=0.9132
 [21:42:52] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
 [21:43:01] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
+[13:24:52] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[13:25:25] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
+[22:16:28] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[22:17:01] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
+[22:17:50] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[22:18:19] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
+[22:16:47] keras 3.15.1 / torch backend on GPU (NVIDIA GeForce GTX 1650)
+[22:17:00] Report: tables in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\results\cnn, figures in C:\Users\ekurl\GitHubRepos\CIFAR-10Classification\figures\cnn
