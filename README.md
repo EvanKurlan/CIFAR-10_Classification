@@ -70,7 +70,7 @@ Outputs:
 The CNN code is in `src/cnn/` and uses Keras 3 on the PyTorch backend. On native Windows, this is how Keras can use an NVIDIA GPU. Install the extra dependencies into the same virtual environment:
 
 ```powershell
-pip install torch --index-url https://download.pytorch.org/whl/cu126
+pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements-cnn.txt
 ```
 
@@ -84,7 +84,7 @@ python .\src\cnn\run_cnn.py --experiments selected --seeds 1 2  # repeat the cho
 python .\src\cnn\run_cnn.py --final-test                        # ONE-TIME test evaluation of the chosen variant
 ```
 
-Models train on 36,000 images. Early stopping and model selection use a 4,000-image holdout taken from the 40,000 Milestone 2 training images. Every model is scored on the same 10,000 validation images as Milestone 2. Outputs go to `results/cnn/` (`cnn_results.json`, `cnn_ablation_table.md`, `cnn_comparison_table.md`, `predictions_val.npz`, `run_log.txt`) and `figures/cnn/`. Model weights are saved to `results/cnn/models/`, which is git-ignored.
+Models train on 36,000 images. Early stopping and model selection use a 4,000-image holdout taken from the 40,000 training images. Every model, CNN or not, is scored on the same 10,000 validation images. Outputs go to `results/cnn/` (`cnn_results.json`, `cnn_ablation_table.md`, `cnn_comparison_table.md`, `predictions_val.npz`, `run_log.txt`) and `figures/cnn/`. Model weights are saved to `results/cnn/models/`, which is git-ignored.
 
 
 Dataset source: Alex Krizhevsky, Vinod Nair, and Geoffrey Hinton, University of Toronto, [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html). 
