@@ -1,12 +1,3 @@
-"""Evaluation for the CNNs, built on the unchanged Milestone 2 metric code.
-
-- ``KerasClassifierAdapter`` gives a Keras model the predict / predict_proba interface, so
-  ``evaluate.evaluate`` computes exactly the same metrics as for the MLP.
-- Calibration (cnn_plan_B_hyperparameters.md §13): temperature scaling fitted on the
-  early-stopping holdout by minimising NLL over T in [0.05, 10]; expected calibration error
-  with 15 equal-width bins; share of errors with top probability > 0.8 (as for the MLP).
-"""
-
 from __future__ import annotations
 
 from typing import Any

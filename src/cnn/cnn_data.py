@@ -1,11 +1,4 @@
-"""CNN view of the Milestone 2 split: images as 32x32x3 arrays plus an early-stopping holdout.
 
-Split (cnn_plan_B_hyperparameters.md §1):
-- the Milestone 2 40,000 train / 10,000 validation split (stratified, seed 42) is reused as is;
-- a stratified 10% of the 40,000 training images (4,000) becomes the early-stopping ("ES")
-  holdout, leaving 36,000 images for fitting;
-- the official test set is only loaded by the one-time final test (``load_final_test_data``).
-"""
 
 from __future__ import annotations
 
