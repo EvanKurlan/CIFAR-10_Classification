@@ -1,14 +1,27 @@
 # CIFAR-10 Classification
 
-Project investigating which CIFAR-10 classes are hardest to distinguish and what contributes to classification errors. It audits the CIFAR-10 Python archive, evaluates a majority-class baseline, compares three pixel flattened learned models (multinomial logistic regression, PCA → kNN and an MLP), and CNN models under one evaluation protocol.
+Project investigating which CIFAR-10 classes are hardest to distinguish and what contributes to classification errors. It audits the CIFAR-10 Python archive, evaluates a majority-class baseline, compares three pixel flattened learned models (multinomial logistic regression, PCA → kNN and an MLP) and a ladder of five convolutional networks. Comparing them shows what errors go away as the models improve and which persist.
+
+## Headline findings
+
+The final CNN reached a macro-F1 of 0.913 on the test set, compared with 0.513 for the MLP. On the shared validation set, the majority-class baseline scored 0.018, logistic regression 0.414, PCA → kNN 0.400, the MLP 0.500 and the final CNN 0.906.
+
+Cat is the hardest class for every model, and cat ↔ dog is the most persistent confusion. Between the MLP and the final CNN, cat ↔ dog errors only halve, from 348 to 164 on the validation set, and the final CNN still recognises only 78% of test cats.
+
+The flattened-pixel models mostly confuse classes that share backgrounds rather than classes with similar objects. For example, kNN labels 23% of cats as frog and 23% of horses as deer, and all three of these models stall at 0.40–0.50 macro-F1. Convolution removes most of these background-driven errors: airplane ↔ ship confusions fall from 239 to 39 and bird ↔ deer from 296 to 41.
+
+What remains for the final CNN is fine-grained animal confusion and genuinely ambiguous images. Animal ↔ animal mistakes make up 68% of its errors, and about half of its errors fall on 490 images that all three training seeds got wrong. Of the CNN components tested, augmentation gave the largest gain at +0.07 macro-F1. BatchNorm and dropout mainly made the model's confidence more reliable rather than raising its score.
+
 
 ## Setup
 
-The workflow expects `cifar-10-python.tar.gz` in the repository root. If it is not present after cloning, download the official CIFAR-10 Python archive:
+The workflow expects `cifar-10-python.tar.gz` in the repository root. If it isn't present after cloning, download the official archive:
 
 ```powershell
 Invoke-WebRequest -Uri https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz -OutFile .\cifar-10-python.tar.gz
 ```
+
+Create the environment:
 
 ```powershell
 py -3 -m venv .venv
@@ -17,60 +30,94 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## How to run the project
+The CNNs use Keras 3 on the PyTorch backend, which is how Keras can use an NVIDIA GPU on native Windows. Install the extra dependencies into the same environment:
 
-From the repository root:
+```powershell
+pip install torch --index-url https://download.pytorch.org/whl/cu126
+pip install -r requirements-cnn.txt
+```
+
+## How to run
+
+All commands run from the repository root.
+
+**Data audit and baseline**
 
 ```powershell
 python .\src\cifar_baseline.py
 ```
 
-The script prints the data audit and baseline metrics, and writes the complete results to `results/baseline_results.json`. To use another copy of the archive:
+**Flattened-pixel models (logistic regression, PCA → kNN, MLP)**
 
 ```powershell
-python .\src\cifar_baseline.py --archive C:\path\to\cifar-10-python.tar.gz --output results\baseline_results.json
+python .\src\run_experiments.py --quick            # smoke test (a few minutes)
+python .\src\run_experiments.py                    # full run: tune with 3-fold CV, fit on 40k, score on validation
+python .\src\make_figures.py                       # redraw figures from saved results
+python .\src\architecture_sweep.py                 # MLP depth/width sensitivity analysis (~22 min, no test set)
+python .\src\run_experiments.py --final-test --model m3   # ONE-TIME test evaluation
 ```
 
-### Flattened Pixel Models Comparisons
+**CNNs**
 
 ```powershell
-# Smoke test (a few minutes): tunes on 2,000 images, fits on 5,000; writes to results\quick and figures\quick
-python .\src\run_experiments.py --quick
-
-# Full run: tunes on 10,000 images (3-fold CV), fits on 40,000, evaluates on the 10,000 validation images
-python .\src\run_experiments.py
-
-# Re-fit/evaluate without re-tuning, or a subset of models
-python .\src\run_experiments.py --skip-tuning --models m1 m3
-
-# Re-draw figures from saved results (no training)
-python .\src\make_figures.py
-
-# MLP architecture sensitivity analysis: depth, width and layer shape (about 22 min; never uses the test set)
-python .\src\architecture_sweep.py
-
-# ONE-TIME final evaluation of the chosen model on the official test set (run last, once)
-python .\src\run_experiments.py --final-test --model m3
+python .\src\cnn\check_gpu.py                                   # confirm the GPU is used; seconds per epoch
+python .\src\cnn\run_cnn.py --check-data                        # figure checking the reshape and augmentation
+python .\src\cnn\run_cnn.py --quick                             # smoke test: 5k images, 3 epochs
+python .\src\cnn\run_cnn.py                                     # ablation ladder B0-B4, seed 0
+python .\src\cnn\run_cnn.py --select                            # apply the selection rule
+python .\src\cnn\run_cnn.py --experiments selected --seeds 1 2  # repeat the chosen variant with two more seeds
+python .\src\cnn\run_cnn.py --final-test                        # ONE-TIME test evaluation
 ```
 
-Outputs:
+**Whole-project comparison figures (no training)**
 
-- `results/tuning_results.json`: grid-search results for each model
-- `results/comparison_results.json`: validation metrics, diagnostics and error analysis
-- `results/comparison_table.md`: the results table
-- `results/mlp_seed_runs.json`: MLP repeated with 3 random seeds
-- `results/predictions_val.npz`: validation predictions and probabilities
-- `results/final_test_result.json`: the one-time test-set result
-- `results/run_log.txt`: console log of the full run
-- `results/architecture_sweep.json`, `results/architecture_sweep_table.md`: the architecture sweep
-- `figures/`: confusion matrices, per-class F1, MLP learning curve, logistic-regression weight templates and misclassified examples
+```powershell
+python .\src\project_figures.py
+```
+
+The full CNN ladder plus seed repeats takes about 3–4 hours on a GTX 1650 (4 GB). Smoke-test outputs go to `quick/` subfolders, which are git-ignored.
+```
+## Repository structure
+
+```
+.
+├── cifar-10-python.tar.gz        dataset archive (git-ignored, download separately)
+├── requirements.txt              core dependencies
+├── requirements-cnn.txt          extra CNN dependencies (Keras 3; torch installed separately)
+├── src/
+│   ├── cifar_baseline.py         loading, data audit, majority-class baseline
+│   ├── data.py                   the shared train/validation split
+│   ├── models.py                 flattened-pixel model pipelines and tuning grids
+│   ├── evaluate.py               metrics and error analysis
+│   ├── run_experiments.py        entry point for the flattened-pixel models
+│   ├── make_figures.py           figures for the flattened-pixel models
+│   ├── architecture_sweep.py     MLP architecture sensitivity analysis
+│   ├── project_figures.py        cross-model comparison figures
+│   └── cnn/
+│       ├── cnn_common.py         Keras backend, paths, training settings, logging
+│       ├── cnn_data.py           image reshaping and fit/holdout/validation split
+│       ├── cnn_models.py         mini-VGG builder, augmentation, the B0–B4 ladder
+│       ├── cnn_train.py          compile, callbacks, training loop
+│       ├── cnn_eval.py           metrics, calibration (ECE, temperature scaling), error pairs
+│       ├── cnn_figures.py        CNN tables and figures
+│       ├── run_cnn.py            CNN entry point (ladder, selection, seeds, final test)
+│       └── check_gpu.py          GPU check and timing
+├── results/
+│   ├── *.json, *.md, *.npz       flattened-pixel results, tables, predictions, test result
+│   └── cnn/                      CNN results, tables, predictions, run log
+│       └── models/               saved CNN weights (git-ignored)
+└── figures/
+    ├── *.png                     flattened-pixel model figures
+    ├── cnn/                      CNN figures (ablation, learning curves, confusion matrix, filters, errors)
+    └── project/                  whole-project comparison figures
+```
 
 ### Running the CNN models
 
 The CNN code is in `src/cnn/` and uses Keras 3 on the PyTorch backend. On native Windows, this is how Keras can use an NVIDIA GPU. Install the extra dependencies into the same virtual environment:
 
 ```powershell
-pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+pip install torch --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements-cnn.txt
 ```
 
@@ -84,7 +131,7 @@ python .\src\cnn\run_cnn.py --experiments selected --seeds 1 2  # repeat the cho
 python .\src\cnn\run_cnn.py --final-test                        # ONE-TIME test evaluation of the chosen variant
 ```
 
-Models train on 36,000 images. Early stopping and model selection use a 4,000-image holdout taken from the 40,000 training images. Every model, CNN or not, is scored on the same 10,000 validation images. Outputs go to `results/cnn/` (`cnn_results.json`, `cnn_ablation_table.md`, `cnn_comparison_table.md`, `predictions_val.npz`, `run_log.txt`) and `figures/cnn/`. Model weights are saved to `results/cnn/models/`, which is git-ignored.
+Models train on 36,000 images. Early stopping and model selection use a 4,000-image holdout taken from the 40,000 Milestone 2 training images. Every model is scored on the same 10,000 validation images as Milestone 2. Outputs go to `results/cnn/` (`cnn_results.json`, `cnn_ablation_table.md`, `cnn_comparison_table.md`, `predictions_val.npz`, `run_log.txt`) and `figures/cnn/`. Model weights are saved to `results/cnn/models/`, which is git-ignored. 
 
 
 Dataset source: Alex Krizhevsky, Vinod Nair, and Geoffrey Hinton, University of Toronto, [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html). 
